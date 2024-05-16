@@ -8,3 +8,5 @@ Rigidity is broken down into 3 zones for different effects on your government:
 * _**Unstable**_: rigidity below 33% will result in an unstable government which grants -20% enactment time and +4 universal pop strength, but also -20% construction efficiency, +50% radicalism from SOL decreases and -20% throughput
 
 Political Rigidity must be kept in check depending on your political goals, and can also be influenced by events and law sways outside of the normal modifiers from laws. The rate at which rigidity increases or decreases to its target level is also influenced by some institutions and laws.
+
+## Law Enactment
