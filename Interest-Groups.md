@@ -16,7 +16,7 @@ These groups represent institutions, and so are not inherently tied to one ideol
 * **Professional Interests** - a largely urban power bloc representing the interests of professionals and merchants. Typically organized into professional associations, craft unions, traditional guilds, and informal cartels, these groups fear encroachment from big businesses and from the masses of laborers. Can lean liberal or conservative, but are generally protectionist and in favor of restrictions on migration.
 * **Military Interests** - this interest group represents the interests of the officer class as well as those capitalizing off of arms production. Generally jingoistic and in favor of expanding the influence of the armed forces over civilian government.
 
-These lead us to one special case which can be ideological or institutional depending on a countries laws on labor organization: Trade Unionists
+These lead us to one special case which can be ideological or institutional depending on a countries laws on labor organization:
 
 ![Trade Unions Icon](https://i.imgur.com/hXcICSl.png)
 
