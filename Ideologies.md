@@ -33,13 +33,18 @@ Additionally, each Ideology falls into one of 10 catagories, defined by what Law
 
 If more specifics are desired, here is the complete list of Ideologies present in the Better Politics Mode, as of 2.1.
 ### Governance
-| Name         | Image          | Laws          |
-|  ---         |     ---        |          ---  |
-| WIP          | WIP            | WIP           |
-| WIP          | WIP            | WIP           | 
+| Name                | Image          | Laws                    | Approvals |
+|  ---                |     ---        |          ---            | ---       |
+| Liberal Republican  | WIP            | Governance Principles:  | <ul><li>Monarchy = disapprove</li><li>Theocracy = disapprove</li><li>Presidential Republic = approve</li><li>Parliamentary Republic = approve</li><li>Council Republic = strongly disapprove</li></ul>|
+| Radical Republican  | WIP            | Governance Principles:  | <ul><li>Monarchy = strongly disapprove</li><li>Theocracy = strongly disapprove</li><li>Presidential Republic = strongly approve</li><li>Parliamentary Republic = strongly approve</li><li>Council Republic = disapprove</li></ul>|
+| Moderate Proletarian| WIP            | Governance Principles:  | <ul><li>Monarchy = strongly disapprove</li><li>Theocracy = strongly disapprove</li><li>Presidential Republic = approve</li><li>Parliamentary Republic = approve</li><li>Council Republic = approve</li></ul>|
+| Radical Proletarian | WIP            | Governance Principles:  | <ul><li>Monarchy = strongly disapprove</li><li>Theocracy = strongly disapprove</li><li>Presidential Republic = disapprove</li><li>Parliamentary Republic = disapprove</li><li>Council Republic = strongly approve</li></ul>|
+| Moderate Monarchist | WIP            | Governance Principles:  | <ul><li>Monarchy = approve</li><li>Theocracy = neutral</li><li>Presidential Republic = disapprove</li><li>Parliamentary Republic = disapprove</li><li>Council Republic = strongly disapprove</li></ul>|
+| Radical Monarchist  | WIP            | Governance Principles:  | <ul><li>Monarchy = strongly approve</li><li>Theocracy = neutral</li><li>Presidential Republic = strongly disapprove</li><li>Parliamentary Republic = strongly disapprove</li><li>Council Republic = strongly disapprove</li></ul>|
+| Theocrat            | WIP            | Governance Principles:  | <ul><li>Monarchy = neutral</li><li>Theocracy = strongly approve</li><li>Presidential Republic = strongly disapprove</li><li>Parliamentary Republic = strongly disapprove</li><li>Council Republic = strongly disapprove</li></ul>|
 
 ### Distribution of Power
-| Name         | Image          | Laws          |
-|  ---         |     ---        |          ---  |
-| WIP          | WIP            | WIP           |
-| WIP          | WIP            | WIP           | 
+| Name         | Image          | Laws          | Approvals |
+|  ---         |     ---        |          ---  | ---       |
+| WIP          | WIP            | WIP           |           |
+| WIP          | WIP            | WIP           |           |
