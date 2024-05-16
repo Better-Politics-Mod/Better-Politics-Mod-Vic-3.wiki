@@ -27,10 +27,19 @@ These lead us to one special case which can be ideological or institutional depe
 IDGs represent the ideological movements of your country, these are tied to a wide set of ideologies and form the foundations of many political parties. These gain greater attraction in times of low political rigidity (see Mechanics) and radicalism. They generally have more ideologies built in than INGs and have a more limited set of possible leader ideologies, often deferring to a moderate leader who follows the default IG ideologies.
 Here we will go over the current IDGs in groups starting with the right.
 #### The Right
-![right wing igs](https://i.imgur.com/csaOeEH.png)
+![right wing ig icons](https://i.imgur.com/csaOeEH.png)
 
 * **Reactionaries** - a broad tent of those who want to go back to the good old days, who unlike niche interest groups elevate their nostalgia to a general politics. The specifics of what they want depends on what the good old days were like (or seemed to be) in each particular country. Subsections of this group include monarchic absolutists, religious moralists, or even wealthy peasants.
 * **Conservatives** - these are the broad set of people who want to preserve the status quo, while situationally advancing or rolling back reforms in response to social crises. Since this is not a unified ideology, conservatives can be rife with internal conflicts, for instance, between those who support libertarianism vs. social paternalism, particularism vs. nationalism, or secularism vs. religious moralism.
-   * Can later develop into Paternal Conservatives who support limited labor and welfare reforms
+   * Can later develop into Paternal Conservatives who support limited labor and welfare reforms.
 * **Fascists** - An extreme-right ideology, fascism is difficult to define in specific terms. Generally characterized by national chauvinism, a reverence of the state, and a rabid hostility to any Left-wing or perceived foreign elements, it is just as much inundated with contradictions -- while fascists often espouse deeply traditional values, they also glorify the efficiency of modern industry and war. This strange coupling of traditionalism with modernity is part of what sets e.g. clerical fascism apart from traditional moralism, and Italian Futurism apart from socialism.
+
+#### The Liberals
+![liberal ig icons](https://i.imgur.com/QT3Ty7E.png)
+
+* **Radical Liberals** - this group takes the ideals of their moderate cousins to their logical end. They agitate for full democracy and social egalitarianism, resorting to revolutionary means where official politics is impossible. As such, they may overlap with socialists early on, though they would grow more moderate over time. Examples include the French Radicals, the 1848 revolutionaries, American Radical Republicans, and Sun Yat-sen's KMT.
+   * Can later evolve into non-revolutionary Progressive Liberals in established democracies.
+* **Moderate Liberals** - classical liberals who wish to reform the state to embrace Englightenment ideals. They usually advocate for laissez-faire economics and civil rights, within a strong nation-state separate from traditional power structures. Examples include the British Whigs, American Republicans, and Russian Kadets.
+* **Market Liberals** - this IDG splits from the moderate liberals later on (see Journal Entries), and are liberals that prioritize laissez-faire economics over liberalization in other spheres of society. Examples include the British Peelites and the early American Republicans.
+* **National Liberals** - this IDG also splits from moderate liberals in a JE and are conservative liberals that prioritize national unity with a strong state and a strong military. Examples include the German National Liberals, French Bonapartists, American War Democrats, and Japanese Imperialists.
 
