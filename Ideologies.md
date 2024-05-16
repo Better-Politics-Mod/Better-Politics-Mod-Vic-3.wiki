@@ -1,5 +1,7 @@
 Ideologies in Victoria 3 are traits that Interest Groups have which determines what laws they are interested in passing. For the Better Politics Mod, the ideologies have been entirely reworked in order to allow for a more comprehensive and dynamic experience when it comes to watching the Interest Groups of the nation change over time.
 
+## Colors
+
 Each ideology in the Better Politics Mod is color coded, in order to give the player a broad idea of what general ideological outlook a specific ideology subscribes to. A single ideology may have two colors in its icon to represent multiple ideological outlooks blending together. The colors used in the mod are the following;
 * Red is associated with Party Socialism and Communism.
 * Orange is associated with Radical Liberalism.
@@ -13,6 +15,8 @@ Each ideology in the Better Politics Mod is color coded, in order to give the pl
 * Brown is associated with Fascism and modern Authoritarianism in general.
 * Grey is associated with Traditionalism and Institutional Interest Groups in general.
 
+## Catagories
+
 Additionally, each Ideology falls into one of 10 catagories, defined by what Laws it relates to. Institutional Interest Groups tend to only have a few, while Ideological Interest Groups usually have all of them. Here is the list of said 10, in the order that they appear on the Politics Screen of one's country;
 * Governance Ideologies relate to the Governance Principle law.
 * Distribution of Power Ideologies relate to the Distribution of Power, Bureaucracy, Free Speech, and Labor Unions laws.
@@ -25,8 +29,17 @@ Additionally, each Ideology falls into one of 10 catagories, defined by what Law
 * Women Ideologies relate to the Rights of Women law.
 * Party Ban Ideologies relate to the Party Laws.
 
+## List
+
 If more specifics are desired, here is the complete list of Ideologies present in the Better Politics Mode, as of 2.1.
+# Governance
 | Name         | Image          | Laws          |
 |  ---         |     ---        |          ---  |
 | WIP          | WIP            | WIP           |
+| WIP          | WIP            | WIP           | 
+
+# Distribution of Power
+| Name         | Image          | Laws          |
+|  ---         |     ---        |          ---  |
 | WIP          | WIP            | WIP           |
+| WIP          | WIP            | WIP           | 
