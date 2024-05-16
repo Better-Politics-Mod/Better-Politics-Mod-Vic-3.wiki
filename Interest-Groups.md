@@ -8,6 +8,8 @@ To begin let's start with the first group
 ### Institutional Interest Groups
 ![Institutional IG Icons](https://i.imgur.com/fZNU0LJ.png)
 
+> "No hard and fast rule can be laid down as to where our legislation shall stop in interfering between man and man, between interest and interest." -Theodore Roosevelt, 1901
+
 These groups represent institutions, and so are not inherently tied to one ideological current, and their alignment in parties may shift throughout the game to to technology, laws, and changes in leadership. From left to right there is:
 * **Church Interests** - very close to the vanilla devout IG, this group represents the interests of the clergy, the most devout and moralists in your population, they are strongest in countries with church run institutions. Generally they lean conservative but become foundational in liberal and agrarian parties depending on leadership
 * **Village Interests** - this group represents the broader non aristocratic elements of the rural areas of your country. This includes peasantry, farmers, and most pops that are working in rural buildings such as farms. Their alignment can swing wildly depending on the law and ideological situation in a country, swinging from being defenders of traditional agriculture, to outright socialists. A powerful Village Interests IG will often break off to join an agrarian party in liberal democracies.
