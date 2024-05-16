@@ -1,4 +1,3 @@
-
 ## Political Rigidity
 ![Political Rigidity Bar](https://i.imgur.com/oGmfJCH.jpeg)
 
