@@ -1,8 +1,8 @@
 ## What have we changed?
 Vanilla Victoria 3 seeks to represent interest groups with a handful of large interest groups representing different segments of the population. We seek to make that system more historical and dynamic by splitting these up into a variety of interest groups.
 In the Better Politics Mod there are two categories of Interest Groups:
-* Institutional Interest Groups (INGs): feature gray icons and represent the foundational institutions and classes of your society, bureaucrats, landowners, etc.
-* Ideological Interest Groups (IDGs): feature colorful icons and represent major ideological currents, these get stronger with high radicalism and a dynamic government
+* **Institutional Interest Groups (INGs)**: feature gray icons and represent the foundational institutions and classes of your society, bureaucrats, landowners, etc.
+* **Ideological Interest Groups (IDGs)**: feature colorful icons and represent major ideological currents, these get stronger with high radicalism and a dynamic government
 
 To begin let's start with the first group
 ### Institutional Interest Groups
@@ -16,12 +16,6 @@ These groups represent institutions, and so are not inherently tied to one ideol
 * **Business Interests** - an interest group representing the interests of industrial capital, this group will be dominated by capitalists as well as other wealthy pops employed in factories and will grow much stronger as a nation industrializes. Can shift ideologically but will almost always be in favor of low government interventionism and free trade. Generally opposed to trade unions.
 * **Professional Interests** - a largely urban power bloc representing the interests of professionals and merchants. Typically organized into professional associations, craft unions, traditional guilds, and informal cartels, these groups fear encroachment from big businesses and from the masses of laborers. Can lean liberal or conservative, but are generally protectionist and in favor of restrictions on migration.
 * **Military Interests** - this interest group represents the interests of the officer class as well as those capitalizing off of arms production. Generally jingoistic and in favor of expanding the influence of the armed forces over civilian government.
-
-These lead us to one special case which can be ideological or institutional depending on a countries laws on labor organization:
-
-![Trade Unions Icon](https://i.imgur.com/BLsBKDW.png)
-
-* **Trade Unionists** - Trade Unionists center their activity on trade unions rather than parties or the government, coordinating strikes and collective bargaining to maintain workers' power against employers. Typically eschewing political goals for economic ones, they become institutional if trade unions are legalized.
 
 ### Ideological Interest Groups
 IDGs represent the ideological movements of your country, these are tied to a wide set of ideologies and form the foundations of many political parties. These gain greater attraction in times of low political rigidity (see Mechanics) and radicalism. They generally have more ideologies built in than INGs and have a more limited set of possible leader ideologies, often deferring to a moderate leader who follows the default IG ideologies.
@@ -43,3 +37,18 @@ Here we will go over the current IDGs in groups starting with the right.
 * **Market Liberals** - this IDG splits from the moderate liberals later on (see Journal Entries), and are liberals that prioritize laissez-faire economics over liberalization in other spheres of society. Examples include the British Peelites and the early American Republicans.
 * **National Liberals** - this IDG also splits from moderate liberals in a JE and are conservative liberals that prioritize national unity with a strong state and a strong military. Examples include the German National Liberals, French Bonapartists, American War Democrats, and Japanese Imperialists.
 
+#### The Left
+![left wing ig icons](https://i.imgur.com/0N6Pnqe.png)
+
+* **Anarchists** - socialists that believe in the immediate abolition of the state. Varied in specific beliefs, anarchists usually follow the tradition of Proudhon and Bakunin against other types of socialism, attempting to form non-hierarchical labor alliances seeking to either outgrow the state or overthrow it in one fell swoop.
+   * Will almost never participate in electoralism outside of council republics.
+* **Independent Socialists** - Socialism, or Social Democracy, refers to the broad tradition of leftists that opposed the anarchists in the First International. Specific tendencies can vary greatly, for instance, between the mass movement of the British Chartists, the secret societies of the Blanquists, the parliamentary politics of Lassalleans, and the scientific socialism of Marxists. 
+   * This IDG will disappear after the split between reformists and revolutionists.
+* **Reformist Socialists** - Reformist Socialists vary in their commitment to reformism and socialism. On the radical end, such as the French Possibilists and the German USPD, are those who prioritize reforms in the present while holding revolution as a long-term goal. In the middle are those who believe that socialism can be attained by reforms alone, such as Eduard Bernstein's faction in the SPD. Finally, on the right wing are those who want to strike a compromise betwen capitalism and socialism, eventually becoming what we know as social democracy today.
+* **Revolutionist Socialists** - Revolutionist Socialists, the progenitors to later Communists, believe that an international dictatorship of the proletariat is the only way to achieve socialism. To them, the struggle for reforms is one component of class struggle, as a means of building the revolutionary consciousness necessary to win political power. Usually, revolutionists also cohere around a mass party as a repository for political experience. Examples include the early German SPD, the German Spartacists, and the Russian Bolsheviks.
+
+#### The Populists
+![populist ig icons](https://i.imgur.com/4XvkJ5O.png)
+
+* **Trade Unionists** - a unique group that centers their activity on trade unions rather than parties or the government, coordinating strikes and collective bargaining to maintain workers' power against employers. Typically eschewing political goals for economic ones, they become an institutional interest group if trade unions are legalized.
+* **Agrarian Populists** - this IDG does not come from a single tradition, and composition can vary greatly even within one country. Generally, they oppose established landowners in favor of egalitarian land use; moderate populists seek local autonomy and tax reform, whereas more radical ones advocate for social revolution. How they swing ideologically is based on historical factors and the progress of certain ideological movements like Agrarian Socialism (see Journal Entries). Examples include the Russian Narodniks and the American Populist Party.
