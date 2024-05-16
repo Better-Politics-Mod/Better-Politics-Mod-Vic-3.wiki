@@ -18,6 +18,6 @@ These groups represent institutions, and so are not inherently tied to one ideol
 
 These lead us to one special case which can be ideological or institutional depending on a countries laws on labor organization:
 
-![Trade Unions Icon](https://i.imgur.com/hXcICSl.png)
+![Trade Unions Icon](https://i.imgur.com/BLsBKDW.png)
 
 * **Trade Unionists** - Trade Unionists center their activity on trade unions rather than parties or the government, coordinating strikes and collective bargaining to maintain workers' power against employers. Typically eschewing political goals for economic ones, they become institutional if trade unions are legalized.
