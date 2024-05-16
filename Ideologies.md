@@ -32,13 +32,13 @@ Additionally, each Ideology falls into one of 10 catagories, defined by what Law
 ## List
 
 If more specifics are desired, here is the complete list of Ideologies present in the Better Politics Mode, as of 2.1.
-# Governance
+### Governance
 | Name         | Image          | Laws          |
 |  ---         |     ---        |          ---  |
 | WIP          | WIP            | WIP           |
 | WIP          | WIP            | WIP           | 
 
-# Distribution of Power
+### Distribution of Power
 | Name         | Image          | Laws          |
 |  ---         |     ---        |          ---  |
 | WIP          | WIP            | WIP           |
