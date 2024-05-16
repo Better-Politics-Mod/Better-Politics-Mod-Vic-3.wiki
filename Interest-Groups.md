@@ -25,6 +25,8 @@ Here we will go over the current IDGs in groups starting with the right.
 #### The Right
 ![right wing ig icons](https://i.imgur.com/csaOeEH.png)
 
+> "That which is best about conservatism, that which, though it cannot be expressed in detail, inspires reverence in all, is the inevitable." -Ralph Waldo Emerson, 1841
+
 * **Reactionaries** - a broad tent of those who want to go back to the good old days, who unlike niche interest groups elevate their nostalgia to a general politics. The specifics of what they want depends on what the good old days were like (or seemed to be) in each particular country. Subsections of this group include monarchic absolutists, religious moralists, or even wealthy peasants.
 * **Conservatives** - these are the broad set of people who want to preserve the status quo, while situationally advancing or rolling back reforms in response to social crises. Since this is not a unified ideology, conservatives can be rife with internal conflicts, for instance, between those who support libertarianism vs. social paternalism, particularism vs. nationalism, or secularism vs. religious moralism.
    * Can later develop into Paternal Conservatives who support limited labor and welfare reforms.
@@ -32,6 +34,8 @@ Here we will go over the current IDGs in groups starting with the right.
 
 #### The Liberals
 ![liberal ig icons](https://i.imgur.com/QT3Ty7E.png)
+
+> "Define it as we may, faith in progress has been the mainspring of liberalism in all its schools and branches." -John Morley, 1908
 
 * **Radical Liberals** - this group takes the ideals of their moderate cousins to their logical end. They agitate for full democracy and social egalitarianism, resorting to revolutionary means where official politics is impossible. As such, they may overlap with socialists early on, though they would grow more moderate over time. Examples include the French Radicals, the 1848 revolutionaries, American Radical Republicans, and Sun Yat-sen's KMT.
    * Can later evolve into non-revolutionary Progressive Liberals in established democracies.
@@ -42,6 +46,8 @@ Here we will go over the current IDGs in groups starting with the right.
 #### The Left
 ![left wing ig icons](https://i.imgur.com/0N6Pnqe.png)
 
+> "Let the ruling classes tremble at a Communistic revolution. The proletarians have nothing to lose but their chains. They have a world to win. WORKING MEN OF ALL COUNTRIES, UNITE!" -Karl Marx and Friedrich Engels, 1848
+
 * **Anarchists** - socialists that believe in the immediate abolition of the state. Varied in specific beliefs, anarchists usually follow the tradition of Proudhon and Bakunin against other types of socialism, attempting to form non-hierarchical labor alliances seeking to either outgrow the state or overthrow it in one fell swoop.
    * Will almost never participate in electoralism outside of council republics.
 * **Independent Socialists** - Socialism, or Social Democracy, refers to the broad tradition of leftists that opposed the anarchists in the First International. Specific tendencies can vary greatly, for instance, between the mass movement of the British Chartists, the secret societies of the Blanquists, the parliamentary politics of Lassalleans, and the scientific socialism of Marxists. 
@@ -51,6 +57,8 @@ Here we will go over the current IDGs in groups starting with the right.
 
 #### The Populists
 ![populist ig icons](https://i.imgur.com/4XvkJ5O.png)
+
+> "This is not a contest between persons. The humblest citizen in all the land, when clad in the armor of a righteous cause, is stronger than all the hosts of error." -William Jennings Bryan, 1896
 
 * **Trade Unionists** - a unique group that centers their activity on trade unions rather than parties or the government, coordinating strikes and collective bargaining to maintain workers' power against employers. Typically eschewing political goals for economic ones, they become an institutional interest group if trade unions are legalized.
 * **Agrarian Populists** - this IDG does not come from a single tradition, and composition can vary greatly even within one country. Generally, they oppose established landowners in favor of egalitarian land use; moderate populists seek local autonomy and tax reform, whereas more radical ones advocate for social revolution. How they swing ideologically is based on historical factors and the progress of certain ideological movements like Agrarian Socialism (see Journal Entries). Examples include the Russian Narodniks and the American Populist Party.
