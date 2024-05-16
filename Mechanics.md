@@ -1,3 +1,4 @@
+> Politics is the art of the possible -Otto von Bismarck, 1867
 ## Political Rigidity
 ![Political Rigidity Bar](https://i.imgur.com/oGmfJCH.jpeg)
 
