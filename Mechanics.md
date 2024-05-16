@@ -1,6 +1,8 @@
-> Politics is the art of the possible -Otto von Bismarck, 1867
+
 ## Political Rigidity
 ![Political Rigidity Bar](https://i.imgur.com/oGmfJCH.jpeg)
+
+> "Politics is the art of the possible." -Otto von Bismarck, 1867
 
 **Political Rigidity** is a new mechanic added to the government panel alongside vanilla legislative ability. While legislative ability is determined by the ideological coherence and clout of your governing coalition, rigidity represents the overall dynamism (or lack thereof) of the political forces in your country. The target level of rigidity is raised by more conservative and traditional laws, as well as by increasing the level of institutions such as the police, and is lowered with more democratic laws such as census and universal suffrage. The level of rigidity also lowers during elections and wars. Lower rigidity increases the attraction to ideological interest groups while raising it grants more attraction to institutional interest groups (see Interest Groups for more information about these).
 Rigidity is broken down into 3 zones for different effects on your government:
