@@ -1,0 +1,3 @@
+In the Better Politics Mod there are two categories of Interest Groups:
+* Institutional Interest Groups (INGs): feature gray icons and represent the foundational institutions and classes of your society, bureaucrats, landowners, etc.
+* Ideological Interest Groups (IDGs): feature colorful icons and represent major ideological currents, these get stronger with high radicalism and a dynamic government
