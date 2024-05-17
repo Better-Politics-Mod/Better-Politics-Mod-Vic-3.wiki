@@ -510,7 +510,341 @@ If more specifics are desired, here is the complete list of Ideologies present i
 </table>
 
 ### Economic
-WIP
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Description</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Laissez-Faire</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly disapprove<br>interventionism = neutral<br>agrarianism = disapprove<br>industry banned = strongly disapprove<br>laissez faire = approve<br>cooperative ownership = strongly disapprove<br>command economy = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="5">This group believes in a market economy that operates optimally when fewer state forces intrude upon it.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = approve<br>protectionism = neutral<br>isolationism = strongly disapprove<br>mercantilism = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = strongly disapprove<br>tenant farmers = neutral<br>homesteading = neutral<br>commercialized agriculture = approve<br>collectivized agriculture = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = neutral<br>land based taxation = disapprove<br>per capita based taxation = approve<br>proportional taxation = disapprove<br>graduated taxation = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = neutral<br>slave trade = strongly disapprove<br>legacy slavery = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Interventionist</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly disapprove<br>interventionism = approve<br>agrarianism = disapprove<br>industry banned = strongly disapprove<br>laissez faire = neutral<br>cooperative ownership = strongly disapprove<br>command economy = neutral</td>
+    <td class="tg-0lax" rowspan="5">This group believes in a market economy that is influenced by some degree of state intervention.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = disapprove<br>protectionism = approve<br>isolationism = neutral<br>mercantilism = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = disapprove<br>tenant farmers = neutral<br>homesteading = neutral<br>commercialized agriculture = approve<br>collectivized agriculture = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = neutral<br>land based taxation = disapprove<br>per capita based taxation = approve<br>proportional taxation = disapprove<br>graduated taxation = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = neutral<br>slave trade = strongly disapprove<br>legacy slavery = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Traditional Agrarian</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly approve<br>interventionism = neutral<br>agrarianism = approve<br>industry banned = disapprove<br>laissez faire = disapprove<br>cooperative ownership = strongly disapprove<br>command economy = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="5">This group wants to maintain a traditional and primarily agrarian economy. Where this is not possible, they wish to limit industrialization through the state.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = disapprove<br>protectionism = neutral<br>isolationism = approve<br>mercantilism = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = approve<br>tenant farmers = strongly approve<br>homesteading = neutral<br>commercialized agriculture = disapprove<br>collectivized agriculture = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = neutral<br>land based taxation = approve<br>per capita based taxation = approve<br>proportional taxation = disapprove<br>graduated taxation = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = neutral<br>slave trade = disapprove<br>legacy slavery = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Modern Agrarian</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly disapprove<br>interventionism = approve<br>agrarianism = approve<br>industry banned = strongly disapprove<br>laissez faire = neutral<br>cooperative ownership = strongly disapprove<br>command economy = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="5">This group represents the interests of the modern commercial farmer. They may feel threatened by urbanization and free trade, and will seek to defend their interests through state intervention.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = neutral<br>protectionism = approve<br>isolationism = neutral<br>mercantilism = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = strongly disapprove<br>tenant farmers = strongly disapprove<br>homesteading = strongly approve<br>commercialized agriculture = approve<br>collectivized agriculture = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = disapprove<br>land based taxation = strongly disapprove<br>per capita based taxation = neutral<br>proportional taxation = approve<br>graduated taxation = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = disapprove<br>slave trade = strongly disapprove<br>legacy slavery = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Agrarian Socialist</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly disapprove<br>interventionism = disapprove<br>agrarianism = approve<br>industry banned = strongly disapprove<br>laissez faire = strongly disapprove<br>cooperative ownership = approve<br>command economy = disapprove</td>
+    <td class="tg-0lax" rowspan="5">This group represents a wide range of views that generally share a preference for equitable or communal ownership of rural land.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = strongly disapprove<br>protectionism = approve<br>isolationism = neutral<br>mercantilism = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = strongly disapprove<br>tenant farmers = strongly disapprove<br>homesteading = approve<br>commercialized agriculture = disapprove<br>collectivized agriculture = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = neutral<br>land based taxation = strongly disapprove<br>per capita based taxation = strongly disapprove<br>proportional taxation = approve<br>graduated taxation = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = strongly disapprove<br>slave trade = strongly disapprove<br>legacy slavery = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Autarky</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly disapprove<br>interventionism = approve<br>agrarianism = disapprove<br>industry banned = strongly disapprove<br>laissez faire = strongly disapprove<br>cooperative ownership = strongly disapprove<br>command economy = strongly approve</td>
+    <td class="tg-0lax" rowspan="5">Pursuing economic independence, this group views heavy economic management are a core function of the state.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = strongly disapprove<br>protectionism = neutral<br>isolationism = strongly approve<br>mercantilism = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = neutral<br>tenant farmers = neutral<br>homesteading = approve<br>commercialized agriculture = disapprove<br>collectivized agriculture = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = disapprove<br>land based taxation = disapprove<br>per capita based taxation = approve<br>proportional taxation = approve<br>graduated taxation = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = approve<br>slave trade = disapprove<br>legacy slavery = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Socialist Autarky</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly disapprove<br>interventionism = disapprove<br>agrarianism = disapprove<br>industry banned = strongly disapprove<br>laissez faire = strongly disapprove<br>cooperative ownership = neutral<br>command economy = strongly approve</td>
+    <td class="tg-0lax" rowspan="5">Pursuing economic independence from capitalist countries, this group sees heavy state management and collectivization of the economy as a necessary intermediary step in socialism.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = strongly disapprove<br>protectionism = neutral<br>isolationism = strongly approve<br>mercantilism = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = strongly disapprove<br>tenant farmers = strongly disapprove<br>homesteading = strongly disapprove<br>commercialized agriculture = strongly disapprove<br>collectivized agriculture = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = neutral<br>land based taxation = strongly disapprove<br>per capita based taxation = disapprove<br>proportional taxation = neutral<br>graduated taxation = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = strongly disapprove<br>slave trade = strongly disapprove<br>legacy slavery = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Socialist Mixed Economy</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly disapprove<br>interventionism = strongly approve<br>agrarianism = strongly disapprove<br>industry banned = strongly disapprove<br>laissez faire = strongly disapprove<br>cooperative ownership = neutral<br>command economy = disapprove</td>
+    <td class="tg-0lax" rowspan="5">This groups seeks to blend the market economy with some amount of state intervention and cooperative ownership as an intermediary step in socialism.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = strongly disapprove<br>protectionism = approve<br>isolationism = disapprove<br>mercantilism = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = strongly disapprove<br>tenant farmers = strongly disapprove<br>homesteading = approve<br>commercialized agriculture = approve<br>collectivized agriculture = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = disapprove<br>land based taxation = strongly disapprove<br>per capita based taxation = neutral<br>proportional taxation = approve<br>graduated taxation = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = strongly disapprove<br>slave trade = strongly disapprove<br>legacy slavery = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Proletarian Economy</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly disapprove<br>interventionism = disapprove<br>agrarianism = strongly disapprove<br>industry banned = strongly disapprove<br>laissez faire = strongly disapprove<br>cooperative ownership = strongly approve<br>command economy = approve</td>
+    <td class="tg-0lax" rowspan="5">This group seeks to maximize cooperative management and ownership over the means of production.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = strongly disapprove<br>protectionism = approve<br>isolationism = neutral<br>mercantilism = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = strongly disapprove<br>tenant farmers = strongly disapprove<br>homesteading = neutral<br>commercialized agriculture = disapprove<br>collectivized agriculture = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = approve<br>land based taxation = strongly disapprove<br>per capita based taxation = disapprove<br>proportional taxation = neutral<br>graduated taxation = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = approve<br>debt slavery = strongly disapprove<br>slave trade = strongly disapprove<br>legacy slavery = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Serf Economy</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly approve<br>interventionism = neutral<br>agrarianism = approve<br>industry banned = disapprove<br>laissez faire = disapprove<br>cooperative ownership = strongly disapprove<br>command economy = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="5">This group seeks to preserve the traditional structure of peasant serfs bound to large agrarian estates.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = disapprove<br>protectionism = neutral<br>isolationism = neutral<br>mercantilism = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = strongly approve<br>tenant farmers = neutral<br>homesteading = strongly disapprove<br>commercialized agriculture = disapprove<br>collectivized agriculture = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = approve<br>land based taxation = strongly approve<br>per capita based taxation = approve<br>proportional taxation = disapprove<br>graduated taxation = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = neutral<br>slave trade = neutral<br>legacy slavery = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Isolationist Serf Economy</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly approve<br>interventionism = neutral<br>agrarianism = approve<br>industry banned = disapprove<br>laissez faire = disapprove<br>cooperative ownership = strongly disapprove<br>command economy = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="5">This group seeks to preserve the traditional structure of peasant serfs bound to large agrarian estates, and the complete exclusion of foreigners.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = strongly disapprove<br>protectionism = disapprove<br>isolationism = approve<br>mercantilism = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = strongly approve<br>tenant farmers = neutral<br>homesteading = strongly disapprove<br>commercialized agriculture = disapprove<br>collectivized agriculture = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = approve<br>land based taxation = strongly approve<br>per capita based taxation = approve<br>proportional taxation = disapprove<br>graduated taxation = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = neutral<br>slave trade = neutral<br>legacy slavery = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Slave Economy</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly approve<br>interventionism = approve<br>agrarianism = strongly approve<br>industry banned = disapprove<br>laissez faire = disapprove<br>cooperative ownership = strongly disapprove<br>command economy = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="5">This group seeks to preserve slavery.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = disapprove<br>protectionism = neutral<br>isolationism = disapprove<br>mercantilism = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">free trade = disapprove<br>protectionism = neutral<br>isolationism = disapprove<br>mercantilism = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = approve<br>land based taxation = approve<br>per capita based taxation = approve<br>proportional taxation = disapprove<br>graduated taxation = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = strongly disapprove<br>debt slavery = neutral<br>slave trade = strongly approve<br>legacy slavery = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Economic Modernizer</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = strongly disapprove<br>interventionism = neutral<br>agrarianism = disapprove<br>industry banned = strongly disapprove<br>laissez faire = neutral<br>cooperative ownership = strongly disapprove<br>command economy = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="5">This group seeks to modernize the economy.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = neutral<br>protectionism = neutral<br>isolationism = strongly disapprove<br>mercantilism = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = strongly disapprove<br>tenant farmers = neutral<br>homesteading = neutral<br>commercialized agriculture = approve<br>collectivized agriculture = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = neutral<br>land based taxation = disapprove<br>per capita based taxation = approve<br>proportional taxation = approve<br>graduated taxation = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = disapprove<br>slave trade = strongly disapprove<br>legacy slavery = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="5">Conservative Agrarian</td>
+    <td class="tg-0lax" rowspan="5">WIP</td>
+    <td class="tg-cly1">Economic System</td>
+    <td class="tg-cly1">traditionalism = disapprove<br>interventionism = approve<br>agrarianism = approve<br>industry banned = strongly disapprove<br>laissez faire = neutral<br>cooperative ownership = strongly disapprove<br>command economy = disapprove</td>
+    <td class="tg-0lax" rowspan="5">This group represents the interests of the modern aristocratic farmer. They may feel threatened by urbanization and free trade, and will seek to defend their interests through state intervention.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Trade Policy</td>
+    <td class="tg-cly1">free trade = disapprove<br>protectionism = approve<br>isolationism = neutral<br>mercantilism = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Land Reform</td>
+    <td class="tg-cly1">serfdom = strongly disapprove<br>tenant farmers = approve<br>homesteading = disapprove<br>commercialized agriculture = neutral<br>collectivized agriculture = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Taxation</td>
+    <td class="tg-cly1">consumption based taxation = neutral<br>land based taxation = approve<br>per capita based taxation = approve<br>proportional taxation = disapprove<br>graduated taxation = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Slavery</td>
+    <td class="tg-cly1">slavery banned = neutral<br>debt slavery = neutral<br>slave trade = disapprove<br>legacy slavery = neutral</td>
+  </tr>
+</tbody>
+</table>
 
 ### Welfare
 WIP
