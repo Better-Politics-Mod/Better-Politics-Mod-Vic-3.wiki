@@ -152,7 +152,7 @@ If more specifics are desired, here is the complete list of Ideologies present i
     <td class="tg-0lax" rowspan="4">Radical Democrat</td>
     <td class="tg-0lax" rowspan="4">WIP</td>
     <td class="tg-cly1">Distribution of Power</td>
-    <td class="tg-cly1">law_autocracy = strongly_disapprove<br>law_technocracy = disapprove<br>law_oligarchy = strongly_disapprove<br>law_landed_voting = strongly_disapprove<br>law_wealth_voting = disapprove<br>law_census_voting = neutral<br>law_universal_suffrage = strongly_approve<br>law_anarchy = disapprove<br>law_military_junta = disapprove</td>
+    <td class="tg-cly1">autocracy = strongly_disapprove<br>technocracy = disapprove<br>oligarchy = strongly_disapprove<br>landed_voting = strongly_disapprove<br>wealth_voting = disapprove<br>census_voting = neutral<br>universal_suffrage = strongly_approve<br>anarchy = disapprove<br>military_junta = disapprove</td>
   </tr>
   <tr>
     <td class="tg-cly1">Bureaucracy</td>
