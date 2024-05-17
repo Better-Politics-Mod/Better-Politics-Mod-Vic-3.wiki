@@ -370,7 +370,144 @@ If more specifics are desired, here is the complete list of Ideologies present i
 </table>
 
 ### State
-WIP
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Minimal State</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-7zrl">Centralization</td>
+    <td class="tg-0lax">unitary = strongly disapprove<br>devolved = disapprove<br>federated = neutral<br>confederated = neutral<br>ad hoc centralization = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Internal Security</td>
+    <td class="tg-0lax">no home affairs = strongly approve<br>national guard = strongly disapprove<br>secret police = strongly disapprove<br>guaranteed liberties = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Policing</td>
+    <td class="tg-0lax">no police = strongly approve<br>local police = disapprove<br>dedicated police = strongly disapprove<br>militarized police = strongly disapprove<br>elected police = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Decentralized State</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-7zrl">Centralization</td>
+    <td class="tg-0lax">unitary = disapprove<br>devolved = neutral<br>federated = approve<br>confederated = strongly approve<br>ad hoc centralization = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Internal Security</td>
+    <td class="tg-0lax">no home affairs = approve<br>national guard = approve<br>secret police = strongly disapprove<br>guaranteed liberties = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Policing</td>
+    <td class="tg-0lax">no police = neutral<br>local police = strongly approve<br>dedicated police = disapprove<br>militarized police = strongly disapprove<br>elected police = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Limited State</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-7zrl">Centralization</td>
+    <td class="tg-0lax">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = neutral<br>ad hoc centralization = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Internal Security</td>
+    <td class="tg-0lax">no home affairs = neutral<br>national guard = neutral<br>secret police = strongly disapprove<br>guaranteed liberties = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Policing</td>
+    <td class="tg-0lax">no police = disapprove<br>local police = approve<br>dedicated police = neutral<br>militarized police = disapprove<br>elected police = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Powerful State</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-7zrl">Centralization</td>
+    <td class="tg-0lax">unitary = approve<br>devolved = approve<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Internal Security</td>
+    <td class="tg-0lax">no home affairs = strongly disapprove<br>national guard = approve<br>secret police = neutral<br>guaranteed liberties = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Policing</td>
+    <td class="tg-0lax">no police = disapprove<br>local police = neutral<br>dedicated police = approve<br>militarized police = approve<br>elected police = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Progressive State</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-7zrl">Centralization</td>
+    <td class="tg-0lax">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Internal Security</td>
+    <td class="tg-0lax">no home affairs = disapprove<br>national guard = disapprove<br>secret police = disapprove<br>guaranteed liberties = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Policing</td>
+    <td class="tg-0lax">no police = strongly disapprove<br>local police = approve<br>dedicated police = neutral<br>militarized police = strongly disapprove<br>elected police = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Security State</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-7zrl">Centralization</td>
+    <td class="tg-0lax">unitary = approve<br>devolved = neutral<br>federated = disapprove<br>confederated = strongly disapprove<br>ad hoc centralization = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Internal Security</td>
+    <td class="tg-0lax">no home affairs = strongly disapprove<br>national guard = neutral<br>secret police = strongly approve<br>guaranteed liberties = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Policing</td>
+    <td class="tg-0lax">no police = strongly disapprove<br>local police = strongly disapprove<br>dedicated police = neutral<br>militarized police = strongly approve<br>elected police = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Subjugated State</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-7zrl">Centralization</td>
+    <td class="tg-0lax">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Internal Security</td>
+    <td class="tg-0lax">no home affairs = approve<br>national guard = disapprove<br>secret police = strongly disapprove<br>guaranteed liberties = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Policing</td>
+    <td class="tg-0lax">no police = approve<br>local police = neutral<br>dedicated police = disapprove<br>militarized police = strongly disapprove<br>elected police = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Subjugated Security State</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-7zrl">Centralization</td>
+    <td class="tg-0lax">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Internal Security</td>
+    <td class="tg-0lax">no home affairs = strongly disapprove<br>national guard = disapprove<br>secret police = approve<br>guaranteed liberties = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Policing</td>
+    <td class="tg-0lax">no police = disapprove<br>local police = disapprove<br>dedicated police = neutral<br>militarized police = approve<br>elected police = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Federated State</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-7zrl">Centralization</td>
+    <td class="tg-0lax">unitary = disapprove<br>devolved = neutral<br>federated = strongly approve<br>confederated = neutral<br>ad hoc centralization = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Internal Security</td>
+    <td class="tg-0lax">no home affairs = neutral<br>national guard = approve<br>secret police = disapprove<br>guaranteed liberties = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-7zrl">Policing</td>
+    <td class="tg-0lax">no police = disapprove<br>local police = neutral<br>dedicated police = approve<br>militarized police = neutral<br>elected police = strongly disapprove</td>
+  </tr>
+</tbody>
+</table>
 
 ### Economic
 WIP
