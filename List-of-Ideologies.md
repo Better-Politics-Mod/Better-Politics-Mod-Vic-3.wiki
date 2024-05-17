@@ -1019,16 +1019,395 @@ This is the complete list of ideologies present in the Better Politics Mod, as o
 </table>
 
 ### Citizenship
-WIP
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Description</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Internationalist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Citizenship</td>
+    <td class="tg-cly1">ethnostate = strongly disapprove<br>national supremacy = strongly disapprove<br>racial segregation = strongly disapprove<br>cultural exclusion = disapprove<br>multicultural = strongly approve</td>
+    <td class="tg-0lax" rowspan="2">Workers of the world, unite! This group seeks to weaken — or abolish — international borders wherever possible.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Migration</td>
+    <td class="tg-cly1">no migration controls = approve<br>migration controls = neutral<br>closed borders = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Closed Internationalist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Citizenship</td>
+    <td class="tg-cly1">ethnostate = strongly disapprove<br>national supremacy = strongly disapprove<br>racial segregation = strongly disapprove<br>cultural exclusion = neutral<br>multicultural = strongly approve</td>
+    <td class="tg-0lax" rowspan="2">This group believes in the international fraternity of peoples, but for any number of reasons sees the need to close off their borders.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Migration</td>
+    <td class="tg-cly1">no migration controls = strongly disapprove<br>migration controls = neutral<br>closed borders = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Immigrant Nationalist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Citizenship</td>
+    <td class="tg-cly1">ethnostate = strongly disapprove<br>national supremacy = disapprove<br>racial segregation = neutral<br>cultural exclusion = strongly approve<br>multicultural = disapprove</td>
+    <td class="tg-0lax" rowspan="2">This group believes that their national culture is defined in part by its melting pot of immigrants. Give me your tired, your poor, your huddled masses (with limits).</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Migration</td>
+    <td class="tg-cly1">no migration controls = approve<br>migration controls = neutral<br>closed borders = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Liberal Nationalist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Citizenship</td>
+    <td class="tg-cly1">ethnostate = strongly disapprove<br>national supremacy = neutral<br>racial segregation = approve<br>cultural exclusion = strongly approve<br>multicultural = disapprove</td>
+    <td class="tg-0lax" rowspan="2">This group has an expansive definition of their nation, and seeks to use national fraternity to do with away with old local or aristocratic ties.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Migration</td>
+    <td class="tg-cly1">no migration controls = disapprove<br>migration controls = approve<br>closed borders = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Nationalist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Citizenship</td>
+    <td class="tg-cly1">ethnostate = neutral<br>national supremacy = strongly approve<br>racial segregation = neutral<br>cultural exclusion = neutral<br>multicultural = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="2">This group believes in a strong national culture and will generally try to exclude or assimilate any ethnic groups that they consider alien.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Migration</td>
+    <td class="tg-cly1">no migration controls = strongly disapprove<br>migration controls = strongly approve<br>closed borders = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Segragationist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Citizenship</td>
+    <td class="tg-cly1">ethnostate = neutral<br>national supremacy = approve<br>racial segregation = strongly approve<br>cultural exclusion = disapprove<br>multicultural = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="2">Motivated by a racial ideology, this group believes that people of different races must be kept apart, with some deserving better treatment than others.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Migration</td>
+    <td class="tg-cly1">no migration controls = disapprove<br>migration controls = strongly approve<br>closed borders = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Ethnonationalist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Citizenship</td>
+    <td class="tg-cly1">ethnostate = strongly approve<br>national supremacy = approve<br>racial segregation = disapprove<br>cultural exclusion = strongly disapprove<br>multicultural = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="2">This group holds that the preservation — or propagation — of their national culture is paramount, and will direct policy towards this end at all costs.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Migration</td>
+    <td class="tg-cly1">no migration controls = strongly disapprove<br>migration controls = disapprove<br>closed borders = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Multiethnic Nationalist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Citizenship</td>
+    <td class="tg-cly1">ethnostate = neutral<br>national supremacy = approve<br>racial segregation = neutral<br>cultural exclusion = approve<br>multicultural = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="2">This group believes in a strong national culture, which may traditionally involve several different ethnicities.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Migration</td>
+    <td class="tg-cly1">no migration controls = strongly disapprove<br>migration controls = strongly approve<br>closed borders = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Traditional Culture</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">Citizenship</td>
+    <td class="tg-cly1">ethnostate = neutral<br>national supremacy = approve<br>racial segregation = neutral<br>cultural exclusion = neutral<br>multicultural = strongly disapprove</td>
+    <td class="tg-cly1">This group does not have any clear citizenship policies, but they are generally oriented towards preserving traditional culture.</td>
+  </tr>
+</tbody>
+</table>
 
 ### Religion
-WIP
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Description</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-cly1">Atheist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-0lax" rowspan="5">Church and State</td>
+    <td class="tg-cly1">state religion = strongly disapprove<br>freedom of conscience = disapprove<br>total separation = approve<br>state atheism = strongly approve</td>
+    <td class="tg-cly1">This group not only rejects any presence of religion in politics, it actively tries to discourage religious belief in society.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Secularist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">state religion = strongly disapprove<br>freedom of conscience = neutral<br>total separation = approve<br>state atheism = neutral</td>
+    <td class="tg-cly1">This group believes that politics should be entirely independent of religious beliefs.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Pluralist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">state religion = disapprove<br>freedom of conscience = approve<br>total separation = approve<br>state atheism = disapprove</td>
+    <td class="tg-cly1">This group believes that a plurality of religious beliefs can serve as the moral backbone of society.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Moralist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">state religion = approve<br>freedom of conscience = approve<br>total separation = disapprove<br>state atheism = strongly disapprove</td>
+    <td class="tg-cly1">This groups believes that governmental policies should be aligned with religious morality.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Radical Moralist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">state religion = strongly approve<br>freedom of conscience = neutral<br>total separation = strongly disapprove<br>state atheism = strongly disapprove</td>
+    <td class="tg-cly1">This groups believes that governmental policies should be aligned with religious morality.</td>
+  </tr>
+</tbody>
+</table>
 
 ### Military
-WIP
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Description</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Militarist</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-cly1">Army Model</td>
+    <td class="tg-cly1">peasant levies = strongly disapprove<br>national militia = neutral<br>mass conscription = strongly approve<br>professional army = approve</td>
+    <td class="tg-0lax" rowspan="3">By Jingo! This group believes that the military should be integrated into the general fabric of society.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Colonization</td>
+    <td class="tg-cly1">no colonial affairs = disapprove<br>frontier colonization = neutral<br>colonial resettlement = neutral<br>colonial exploitation = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Officer Composition</td>
+    <td class="tg-cly1">noble officers = strongly disapprove<br>purchased officers = disapprove<br>professional officers = neutral<br>political officers = approve<br>elected officers = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Patriotic</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-cly1">Army Model</td>
+    <td class="tg-cly1">peasant levies = strongly disapprove<br>national militia = neutral<br>mass conscription = approve<br>professional army = strongly approve</td>
+    <td class="tg-0lax" rowspan="3">This group supports a strong, professional army for national defense — and the occasional expedition, if need be.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Colonization</td>
+    <td class="tg-cly1">no colonial affairs = disapprove<br>frontier colonization = approve<br>colonial resettlement = neutral<br>colonial exploitation = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Officer Composition</td>
+    <td class="tg-cly1">noble officers = strongly disapprove<br>purchased officers = disapprove<br>professional officers = approve<br>political officers = disapprove<br>elected officers = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Frontier Expansionist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Army Model</td>
+    <td class="tg-cly1">peasant levies = neutral<br>national militia = approve<br>mass conscription = neutral<br>professional army = neutral</td>
+    <td class="tg-0lax" rowspan="2">This group prefers a loosely organized army for the purposes of escorting settlers — or evacuating locals — in hostile frontiers.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Colonization</td>
+    <td class="tg-cly1">no colonial affairs = neutral<br>frontier colonization = strongly approve<br>colonial resettlement = neutral<br>colonial exploitation = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Anti-militarist</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-cly1">Army Model</td>
+    <td class="tg-cly1">peasant levies = disapprove<br>national militia = approve<br>mass conscription = strongly disapprove<br>professional army = disapprove</td>
+    <td class="tg-0lax" rowspan="3">If there needs to be a military at all, this group believes that it is ideally small, decentralized, and entirely voluntary.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Colonization</td>
+    <td class="tg-cly1">no colonial affairs = strongly approve<br>frontier colonization = disapprove<br>colonial resettlement = disapprove<br>colonial exploitation = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Officer Composition</td>
+    <td class="tg-cly1">noble officers = strongly disapprove<br>purchased officers = strongly disapprove<br>professional officers = disapprove<br>political officers = disapprove<br>elected officers = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Aristocratic Militarist</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-cly1">Army Model</td>
+    <td class="tg-cly1">peasant levies = strongly approve<br>national militia = disapprove<br>mass conscription = approve<br>professional army = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="3">This group believes that the military should consist primarily of peasant armies led by aristocrats. They see a professional military caste as a threat to their own power.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Colonization</td>
+    <td class="tg-cly1">no colonial affairs = neutral<br>frontier colonization = neutral<br>colonial resettlement = disapprove<br>colonial exploitation = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Officer Composition</td>
+    <td class="tg-cly1">noble officers = strongly approve<br>purchased officers = disapprove<br>professional officers = disapprove<br>political officers = strongly disapprove<br>elected officers = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Revolutionary Militarist</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-cly1">Army Model</td>
+    <td class="tg-cly1">peasant levies = disapprove<br>national militia = approve<br>mass conscription = strongly approve<br>professional army = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="3">While this group might be anti-militaristic in times of peace, they believe that a mass army is needed to defend the revolution, at all costs.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Colonization</td>
+    <td class="tg-cly1">no colonial affairs = disapprove<br>frontier colonization = neutral<br>colonial resettlement = disapprove<br>colonial exploitation = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Officer Composition</td>
+    <td class="tg-cly1">noble officers = strongly disapprove<br>purchased officers = strongly disapprove<br>professional officers = neutral<br>political officers = strongly approve<br>elected officers = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Emergancy Militarist</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-cly1">Army Model</td>
+    <td class="tg-cly1">peasant levies = strongly disapprove<br>national militia = disapprove<br>mass conscription = strongly approve<br>professional army = neutral</td>
+    <td class="tg-0lax" rowspan="3">Under the pressure of a large-scale conflict, this group now pushes for mass mobilization despite its peacetime military policy.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Colonization</td>
+    <td class="tg-cly1">no colonial affairs = neutral<br>frontier colonization = neutral<br>colonial resettlement = neutral<br>colonial exploitation = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Officer Composition</td>
+    <td class="tg-cly1">noble officers = strongly disapprove<br>purchased officers = disapprove<br>professional officers = approve<br>political officers = disapprove<br>elected officers = strongly disapprove</td>
+  </tr>
+</tbody>
+</table>
 
 ### Women
-WIP
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Description</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-cly1">Gender Egalitarian</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-0lax" rowspan="4">Rights of Women</td>
+    <td class="tg-cly1">no womens rights = strongly disapprove<br>women own property = disapprove<br>women in the workplace = approve<br>womens suffrage = strongly approve</td>
+    <td class="tg-cly1">This group holds that all people should share equal rights in government and in civil society, regardless of gender.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Benevolent Sexism</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no womens rights = strongly disapprove<br>women own property = disapprove<br>women in the workplace = approve<br>womens suffrage = neutral</td>
+    <td class="tg-cly1">This group believes that the gentler sex deserves equal treatment by the government, but really their proper place is at home.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Moderate Patriarchy</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no womens rights = neutral<br>women own property = approve<br>women in the workplace = disapprove<br>womens suffrage = strongly disapprove</td>
+    <td class="tg-cly1">This group believes that women should be treated as inherently lesser than men, in government and in civil society.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Extreme Patriarchy</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no womens rights = strongly approve<br>women own property = neutral<br>women in the workplace = strongly disapprove<br>womens suffrage = strongly disapprove</td>
+    <td class="tg-cly1">This group believes that women's role in society should be entirely limited to the home, or in extreme cases be the property of men.</td>
+  </tr>
+</tbody>
+</table>
 
 ### Party Ban
-WIP
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Description</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-cly1">Party Ban Averse</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-0lax" rowspan="11">Party Laws</td>
+    <td class="tg-cly1">no party bans = neutral<br>party anti socialist = disapprove<br>party anti reactionary = disapprove<br>party reactionary only = disapprove<br>party socialist only = disapprove<br>party liberal only = disapprove</td>
+    <td class="tg-cly1">As a result of apathy or ideological commitment to freedom of assembly, this group is opposed to wholesale bans on political parties.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Party Ban Opposed</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no party bans = neutral<br>party anti socialist = strongly disapprove<br>party anti reactionary = strongly disapprove<br>party reactionary only = strongly disapprove<br>party socialist only = strongly disapprove<br>party liberal only = strongly disapprove</td>
+    <td class="tg-cly1">This group is strongly commited to stand against the overreach of the state and stands against the bans of any political parties.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Socialist Antifascist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no party bans = disapprove<br>party anti socialist = strongly disapprove<br>party anti reactionary = approve<br>party reactionary only = strongly disapprove<br>party socialist only = neutral<br>party liberal only = strongly disapprove</td>
+    <td class="tg-cly1">Fearing the prominence of fascist demagogues and the threat they pose to socialism, this group promotes bans on reactionary parties.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Socialist Parties Only</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no party bans = disapprove<br>party anti socialist = strongly disapprove<br>party anti reactionary = neutral<br>party reactionary only = strongly disapprove<br>party socialist only = approve<br>party liberal only = strongly disapprove</td>
+    <td class="tg-cly1">This group believes that the suppression of all non-socialist party activity will protect the worker's republic from counter-revolution.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">No Radical Parties</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no party bans = disapprove<br>party anti socialist = approve<br>party anti reactionary = approve<br>party reactionary only = strongly disapprove<br>party socialist only = strongly disapprove<br>party liberal only = strongly approve</td>
+    <td class="tg-cly1">This group believes that a stable and prosperous liberal democracy can only function if the radical populists are prevented from forming their dangerous parties.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Liberal Antifascist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no party bans = disapprove<br>party anti socialist = disapprove<br>party anti reactionary = approve<br>party reactionary only = strongly disapprove<br>party socialist only = strongly disapprove<br>party liberal only = neutral</td>
+    <td class="tg-cly1">Fearing the prominence of fascist demagogues and the threat they pose to democracy, this group promotes bans on reactionary parties.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Liberal Anticommunist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no party bans = disapprove<br>party anti socialist = approve<br>party anti reactionary = disapprove<br>party reactionary only = strongly disapprove<br>party socialist only = strongly disapprove<br>party liberal only = neutral</td>
+    <td class="tg-cly1">To stop the rise of socialism that threatens the stability of the nation this group believes that it is necessary to curtail the ability of the socialist parties to form.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Right Parties Only</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no party bans = disapprove<br>party anti socialist = neutral<br>party anti reactionary = strongly disapprove<br>party reactionary only = approve<br>party socialist only = strongly disapprove<br>party liberal only = strongly disapprove</td>
+    <td class="tg-cly1">This group believes that only those that espouse proper traditional values must be allowed to form a party in this country in order to preserve it from so-called 'degeneracy'</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Right Anticommunist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">no party bans = disapprove<br>party anti socialist = approve<br>party anti reactionary = strongly disapprove<br>party reactionary only = neutral<br>party socialist only = strongly disapprove<br>party liberal only = strongly disapprove</td>
+    <td class="tg-cly1">To stop the rise of socialism against the proper social order, this group believes that it is necessary to curtail the ability of the socialist parties to form.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Pro Single Party**</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">party single = approve</td>
+    <td class="tg-cly1">NA</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Against Single Party**</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">party single = strongly disapprove</td>
+    <td class="tg-cly1">NA</td>
+  </tr>
+</tbody>
+</table>
