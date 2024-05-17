@@ -815,7 +815,208 @@ This is the complete list of ideologies present in the Better Politics Mod, as o
 </table>
 
 ### Welfare
-WIP
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Description</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax" rowspan="6">Expansive Labor Reforms</td>
+    <td class="tg-0lax" rowspan="6">WIP</td>
+    <td class="tg-cly1">Education System</td>
+    <td class="tg-cly1">no schools = strongly disapprove<br>religious schools = disapprove<br>private schools = disapprove<br>public schools = approve</td>
+    <td class="tg-0lax" rowspan="6">This group strives for ever higher labor reforms.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Health System</td>
+    <td class="tg-cly1">no health system = strongly disapprove<br>charitable health system = disapprove<br>private health insurance = disapprove<br>public health insurance = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Rights</td>
+    <td class="tg-cly1">no workers rights = strongly disapprove<br>regulatory bodies = approve<br>worker protections = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Children's Rights</td>
+    <td class="tg-cly1">child labor allowed = strongly disapprove<br>restricted child labor = approve<br>compulsory primary school = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Welfare</td>
+    <td class="tg-cly1">no social security = strongly disapprove<br>poor s = disapprove<br>wage subsidies = neutral<br>old age pension = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Work Time Regulations</td>
+    <td class="tg-cly1">unregulated work time = strongly disapprove<br>token time regulations = disapprove<br>limited work hours = approve<br>protected leisure = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="6">Public Welfare</td>
+    <td class="tg-0lax" rowspan="6">WIP</td>
+    <td class="tg-cly1">Education System</td>
+    <td class="tg-cly1">no schools = disapprove<br>religious schools = neutral<br>private schools = neutral<br>public schools = approve</td>
+    <td class="tg-0lax" rowspan="6">This group holds that the public should guarantees some degree of welfare for all.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Health System</td>
+    <td class="tg-cly1">no health system = disapprove<br>charitable health system = neutral<br>private health insurance = neutral<br>public health insurance = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Rights</td>
+    <td class="tg-cly1">no workers rights = strongly disapprove<br>regulatory bodies = approve<br>worker protections = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Children's Rights</td>
+    <td class="tg-cly1">child labor allowed = strongly disapprove<br>restricted child labor = approve<br>compulsory primary school = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Welfare</td>
+    <td class="tg-cly1">no social security = disapprove<br>poor s = neutral<br>wage subsidies = approve<br>old age pension = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Work Time Regulations</td>
+    <td class="tg-cly1">unregulated work time = strongly disapprove<br>token time regulations = neutral<br>limited work hours = approve<br>protected leisure = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="6">Paternalistic Welfare</td>
+    <td class="tg-0lax" rowspan="6">WIP</td>
+    <td class="tg-cly1">Education System</td>
+    <td class="tg-cly1">no schools = disapprove<br>religious schools = neutral<br>private schools = disapprove<br>public schools = approve</td>
+    <td class="tg-0lax" rowspan="6">Cynically or sincerely, this group believes that the state should provide a basic standard of living for the poor, helpless masses — lest they get too uppity!</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Health System</td>
+    <td class="tg-cly1">no health system = disapprove<br>charitable health system = neutral<br>private health insurance = approve<br>public health insurance = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Rights</td>
+    <td class="tg-cly1">no workers rights = neutral<br>regulatory bodies = approve<br>worker protections = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Children's Rights</td>
+    <td class="tg-cly1">child labor allowed = disapprove<br>restricted child labor = approve<br>compulsory primary school = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Welfare</td>
+    <td class="tg-cly1">no social security = neutral<br>poor s = approve<br>wage subsidies = neutral<br>old age pension = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Work Time Regulations</td>
+    <td class="tg-cly1">unregulated work time = neutral<br>token time regulations = approve<br>limited work hours = neutral<br>protected leisure = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="6">Market Welfare</td>
+    <td class="tg-0lax" rowspan="6">WIP</td>
+    <td class="tg-cly1">Education System</td>
+    <td class="tg-cly1">no schools = disapprove<br>religious schools = disapprove<br>private schools = neutral<br>public schools = neutral</td>
+    <td class="tg-0lax" rowspan="6">This group believes that the invisible hand is the best guarantor of welfare.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Health System</td>
+    <td class="tg-cly1">no health system = disapprove<br>charitable health system = approve<br>private health insurance = approve<br>public health insurance = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Rights</td>
+    <td class="tg-cly1">no workers rights = approve<br>regulatory bodies = disapprove<br>worker protections = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Children's Rights</td>
+    <td class="tg-cly1">child labor allowed = approve<br>restricted child labor = disapprove<br>compulsory primary school = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Welfare</td>
+    <td class="tg-cly1">no social security = approve<br>poor s = strongly approve<br>wage subsidies = disapprove<br>old age pension = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Work Time Regulations</td>
+    <td class="tg-cly1">unregulated work time = neutral<br>token time regulations = disapprove<br>limited work hours = strongly disapprove<br>protected leisure = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="6">Religious Welfare</td>
+    <td class="tg-0lax" rowspan="6">WIP</td>
+    <td class="tg-cly1">Education System</td>
+    <td class="tg-cly1">no schools = neutral<br>religious schools = approve<br>private schools = neutral<br>public schools = neutral</td>
+    <td class="tg-0lax" rowspan="6">This group believes that welfare through religious charity is a moral good.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Health System</td>
+    <td class="tg-cly1">no health system = neutral<br>charitable health system = approve<br>private health insurance = disapprove<br>public health insurance = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Rights</td>
+    <td class="tg-cly1">no workers rights = neutral<br>regulatory bodies = disapprove<br>worker protections = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Children's Rights</td>
+    <td class="tg-cly1">child labor allowed = disapprove<br>restricted child labor = approve<br>compulsory primary school = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Welfare</td>
+    <td class="tg-cly1">no social security = neutral<br>poor s = approve<br>wage subsidies = neutral<br>old age pension = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Work Time Regulations</td>
+    <td class="tg-cly1">unregulated work time = disapprove<br>token time regulations = neutral<br>limited work hours = disapprove<br>protected leisure = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="6">No Welfare</td>
+    <td class="tg-0lax" rowspan="6">WIP</td>
+    <td class="tg-cly1">Education System</td>
+    <td class="tg-cly1">no schools = neutral<br>religious schools = strongly disapprove<br>private schools = disapprove<br>public schools = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="6">Let them eat cake!</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Health System</td>
+    <td class="tg-cly1">no health system = neutral<br>charitable health system = strongly disapprove<br>private health insurance = disapprove<br>public health insurance = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Rights</td>
+    <td class="tg-cly1">no workers rights = neutral<br>regulatory bodies = disapprove<br>worker protections = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Children's Rights</td>
+    <td class="tg-cly1">child labor allowed = neutral<br>restricted child labor = disapprove<br>compulsory primary school = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Welfare</td>
+    <td class="tg-cly1">no social security = neutral<br>poor s = disapprove<br>wage subsidies = strongly disapprove<br>old age pension = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Work Time Regulations</td>
+    <td class="tg-cly1">unregulated work time = neutral<br>token time regulations = disapprove<br>limited work hours = strongly disapprove<br>protected leisure = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="6">Secular Anti-Welfare</td>
+    <td class="tg-0lax" rowspan="6">WIP</td>
+    <td class="tg-cly1">Education System</td>
+    <td class="tg-cly1">no schools = neutral<br>religious schools = disapprove<br>private schools = approve<br>public schools = approve</td>
+    <td class="tg-0lax" rowspan="6">Staunchly defending the interests of a secular oligarchy, this group stands against state welfare, especially those tied to religious institutions.</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Health System</td>
+    <td class="tg-cly1">no health system = neutral<br>charitable health system = disapprove<br>private health insurance = approve<br>public health insurance = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Rights</td>
+    <td class="tg-cly1">no workers rights = neutral<br>regulatory bodies = disapprove<br>worker protections = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Children's Rights</td>
+    <td class="tg-cly1">child labor allowed = neutral<br>restricted child labor = disapprove<br>compulsory primary school = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Welfare</td>
+    <td class="tg-cly1">no social security = approve<br>poor s = neutral<br>wage subsidies = disapprove<br>old age pension = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Work Time Regulations</td>
+    <td class="tg-cly1">unregulated work time = neutral<br>token time regulations = disapprove<br>limited work hours = strongly disapprove<br>protected leisure = strongly disapprove</td>
+  </tr>
+</tbody>
+</table>
 
 ### Citizenship
 WIP
