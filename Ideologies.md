@@ -371,3 +371,24 @@ If more specifics are desired, here is the complete list of Ideologies present i
 
 ### State
 WIP
+
+### Economic
+WIP
+
+### Welfare
+WIP
+
+### Citizenship
+WIP
+
+### Religion
+WIP
+
+### Military
+WIP
+
+### Women
+WIP
+
+### Party Ban
+WIP
