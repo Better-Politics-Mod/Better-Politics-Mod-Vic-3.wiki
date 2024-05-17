@@ -46,43 +46,37 @@ If more specifics are desired, here is the complete list of Ideologies present i
   <tr>
     <td class="tg-76ga">Liberal Republican</td>
     <td class="tg-76ga">WIP</td>
-    <td class="tg-76ga">Governance Principles:</td>
+    <td class="tg-76ga" rowspan="7">Governance Principles</td>
     <td class="tg-hx86">Monarchy = disapprove<br>Theocracy = disapprove<br>Presidential Republic = approve<br>Parliamentary Republic = approve<br>Council Republic = strongly disapprove</td>
   </tr>
   <tr>
     <td class="tg-76ga">Radical Republican</td>
     <td class="tg-76ga">WIP</td>
-    <td class="tg-76ga">Governance Principles:</td>
     <td class="tg-hx86">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = strongly approve<br>Parliamentary Republic = strongly approve<br>Council Republic = disapprove</td>
   </tr>
   <tr>
     <td class="tg-76ga">Moderate Proletarian</td>
     <td class="tg-76ga">WIP</td>
-    <td class="tg-76ga">Governance Principles:</td>
     <td class="tg-hx86">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = approve<br>Parliamentary Republic = approve<br>Council Republic = approve</td>
   </tr>
   <tr>
     <td class="tg-76ga">Radical Proletarian</td>
     <td class="tg-76ga">WIP</td>
-    <td class="tg-76ga">Governance Principles:</td>
     <td class="tg-hx86">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = disapprove<br>Parliamentary Republic = disapprove<br>Council Republic = strongly approve</td>
   </tr>
   <tr>
     <td class="tg-76ga">Moderate Monarchist</td>
     <td class="tg-76ga">WIP</td>
-    <td class="tg-76ga">Governance Principles:</td>
     <td class="tg-hx86">Monarchy = approve<br>Theocracy = neutral<br>Presidential Republic = disapprove<br>Parliamentary Republic = disapprove<br>Council Republic = strongly disapprove</td>
   </tr>
   <tr>
     <td class="tg-76ga">Radical Monarchist</td>
     <td class="tg-76ga">WIP</td>
-    <td class="tg-76ga">Governance Principles:</td>
     <td class="tg-hx86">Monarchy = strongly approve<br>Theocracy = neutral<br>Presidential Republic = strongly disapprove<br>Parliamentary Republic = strongly disapprove<br>Council Republic = strongly disapprove</td>
   </tr>
   <tr>
     <td class="tg-76ga">Theocrat</td>
     <td class="tg-76ga">WIP</td>
-    <td class="tg-76ga">Governance Principles:</td>
     <td class="tg-hx86">Monarchy = neutral<br>Theocracy = strongly approve<br>Presidential Republic = strongly disapprove<br>Parliamentary Republic = strongly disapprove<br>Council Republic = strongly disapprove</td>
   </tr>
 </tbody>
