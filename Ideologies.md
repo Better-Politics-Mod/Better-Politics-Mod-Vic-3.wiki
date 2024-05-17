@@ -44,7 +44,297 @@ If more specifics are desired, here is the complete list of Ideologies present i
 | Theocrat            | WIP            | Governance Principles:  | <ul><li>Monarchy = neutral</li><li>Theocracy = strongly approve</li><li>Presidential Republic = strongly disapprove</li><li>Parliamentary Republic = strongly disapprove</li><li>Council Republic = strongly disapprove</li></ul>|
 
 ### Distribution of Power
-| Name         | Image          | Laws          | Approvals |
-|  ---         |     ---        |          ---  | ---       |
-| WIP          | WIP            | WIP           |           |
-| WIP          | WIP            | WIP           |           |
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg .tg-cly1{text-align:left;vertical-align:middle}
+.tg .tg-8bk3{background-color:#FFF;color:#1F2328;font-weight:bold;text-align:center;vertical-align:bottom}
+.tg .tg-0lax{text-align:left;vertical-align:top}
+</style>
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Party Socialist</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-cly1">Autocracy = strongly disapprove<br>Oligarchy = strongly disapprove<br>Technocracy = strongly disapprove<br>Military Junta = strongly disapprove<br>Landed Voting = strongly disapprove<br>Wealth Voting = strongly disapprove<br>Census Voting = disapprove<br>Universal Suffrage = neutral<br>Anarchy = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-cly1">Hereditary Bureaucrats = strongly disapprove<br>Appointed Bureaucrats = approve<br>Elected Bureaucrats = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-cly1">Outlawed Dissent = strongly disapprove<br>Censorship = disapprove<br>Right of Assembly = neutral<br>Protected Speech = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-cly1">Illegal Labor Unions = strongly disapprove<br>State Controlled Labor Unions = strongly disapprove<br>Limited Labor Unions = strongly disapprove<br>All Labor Unions Allowed = neutral<br>Socialist Labor Unions = strongly approve<br>Syndicalism = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Anarchist</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-cly1">Autocracy = strongly disapprove<br>Oligarchy = strongly disapprove<br>Technocracy = strongly disapprove<br>Military Junta = strongly disapprove<br>Landed Voting = strongly disapprove<br>Wealth Voting = strongly disapprove<br>Census Voting = strongly disapprove<br>Universal Suffrage = neutral<br>Anarchy = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-cly1">Hereditary Bureaucrats = strongly disapprove<br>Appointed Bureaucrats = disapprove<br>Elected Bureaucrats = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-cly1">Outlawed Dissent = strongly disapprove<br>Censorship = strongly disapprove<br>Right of Assembly = disapprove<br>Protected Speech = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-cly1">Illegal Labor Unions = strongly disapprove<br>State Controlled Labor Unions = strongly disapprove<br>Limited Labor Unions = strongly disapprove<br>All Labor Unions Allowed = neutral<br>Socialist Labor Unions = approve<br>Syndicalism = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Party-Statist</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-cly1">Autocracy = disapprove<br>Oligarchy = disapprove<br>Technocracy = approve<br>Military Junta = neutral<br>Landed Voting = disapprove<br>Wealth Voting = disapprove<br>Census Voting = approve<br>Universal Suffrage = disapprove<br>Anarchy = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-cly1">Hereditary Bureaucrats = strongly disapprove<br>Appointed Bureaucrats = approve<br>Elected Bureaucrats = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-cly1">Outlawed Dissent = approve<br>Censorship = approve<br>Right of Assembly = neutral<br>Protected Speech = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-cly1">Illegal Labor Unions = approve<br>State Controlled Labor Unions = strongly approve<br>Limited Labor Unions = disapprove<br>All Labor Unions Allowed = strongly disapprove<br>Socialist Labor Unions = strongly disapprove<br>Syndicalism = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Radical Democrat</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-cly1">law_autocracy = strongly_disapprove<br>law_technocracy = disapprove<br>law_oligarchy = strongly_disapprove<br>law_landed_voting = strongly_disapprove<br>law_wealth_voting = disapprove<br>law_census_voting = neutral<br>law_universal_suffrage = strongly_approve<br>law_anarchy = disapprove<br>law_military_junta = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-0lax">law_hereditary_bureaucrats = strongly_disapprove<br>law_appointed_bureaucrats = neutral<br>law_elected_bureaucrats = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-0lax">law_outlawed_dissent = strongly_disapprove<br>law_censorship = strongly_disapprove<br>law_right_of_assembly = neutral<br>law_protected_speech = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = strongly_disapprove<br>law_state_controlled_labor_unions = disapprove<br>law_limited_labor_unions = disapprove<br>law_syndicalism = strongly_disapprove<br>law_all_labor_unions_allowed = approve<br>law_socialist_labor_unions = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Moderate Democrat</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-cly1">law_autocracy = strongly_disapprove<br>law_oligarchy = disapprove<br>law_technocracy = neutral<br>law_military_junta = disapprove<br>law_landed_voting = approve<br>law_wealth_voting = approve<br>law_census_voting = strongly_approve<br>law_universal_suffrage = approve<br>law_anarchy = strongly_disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-cly1">law_hereditary_bureaucrats = disapprove<br>law_appointed_bureaucrats = neutral<br>law_elected_bureaucrats = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-0lax">law_outlawed_dissent = strongly_disapprove<br>law_censorship = disapprove<br>law_right_of_assembly = approve<br>law_protected_speech = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = neutral<br>law_state_controlled_labor_unions = neutral<br>law_limited_labor_unions = approve<br>law_syndicalism = strongly_disapprove<br>law_all_labor_unions_allowed = disapprove<br>law_socialist_labor_unions = strongly_disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Authoritarian Democrat</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-cly1">law_autocracy = disapprove<br>law_technocracy = neutral<br>law_oligarchy = disapprove<br>law_landed_voting = approve<br>law_wealth_voting = strongly_approve<br>law_census_voting = approve<br>law_universal_suffrage = disapprove<br>law_anarchy = strongly_disapprove<br>law_military_junta = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-cly1">law_hereditary_bureaucrats = neutral<br>law_appointed_bureaucrats = approve<br>law_elected_bureaucrats = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-cly1">law_outlawed_dissent = neutral<br>law_censorship = approve<br>law_right_of_assembly = approve<br>law_protected_speech = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = approve<br>law_state_controlled_labor_unions = approve<br>law_limited_labor_unions = approve<br>law_all_labor_unions_allowed = disapprove<br>law_socialist_labor_unions = strongly_disapprove<br>law_syndicalism = strongly_disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Autocrat</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-0lax">law_autocracy = strongly_approve<br>law_technocracy = strongly_disapprove<br>law_oligarchy = neutral<br>law_landed_voting = neutral<br>law_wealth_voting = disapprove<br>law_census_voting = strongly_disapprove<br>law_universal_suffrage = strongly_disapprove<br>law_anarchy = strongly_disapprove<br>law_military_junta = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-cly1">law_hereditary_bureaucrats = approve<br>law_appointed_bureaucrats = approve<br>law_elected_bureaucrats = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-cly1">law_outlawed_dissent = approve<br>law_censorship = approve<br>law_right_of_assembly = disapprove<br>law_protected_speech = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = approve<br>law_state_controlled_labor_unions = disapprove<br>law_limited_labor_unions = strongly_disapprove<br>law_all_labor_unions_allowed = strongly_disapprove<br>law_socialist_labor_unions = strongly_disapprove<br>law_syndicalism = strongly_disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Oligarch</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-0lax">law_autocracy = neutral<br>law_technocracy = neutral<br>law_oligarchy = strongly_approve<br>law_landed_voting = approve<br>law_wealth_voting = neutral<br>law_census_voting = strongly_disapprove<br>law_universal_suffrage = strongly_disapprove<br>law_anarchy = strongly_disapprove<br>law_military_junta = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-cly1">law_hereditary_bureaucrats = approve<br>law_appointed_bureaucrats = approve<br>law_elected_bureaucrats = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-cly1">law_outlawed_dissent = disapprove<br>law_censorship = approve<br>law_right_of_assembly = neutral<br>law_protected_speech = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = approve<br>law_state_controlled_labor_unions = disapprove<br>law_limited_labor_unions = strongly_disapprove<br>law_all_labor_unions_allowed = strongly_disapprove<br>law_socialist_labor_unions = strongly_disapprove<br>law_syndicalism = strongly_disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Technocrat</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-cly1">law_autocracy = strongly_disapprove<br>law_technocracy = strongly_approve<br>law_oligarchy = approve<br>law_landed_voting = disapprove<br>law_wealth_voting = approve<br>law_census_voting = approve<br>law_universal_suffrage = disapprove<br>law_anarchy = strongly_disapprove<br>law_military_junta = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-0lax">law_hereditary_bureaucrats = strongly_disapprove<br>law_appointed_bureaucrats = approve<br>law_elected_bureaucrats = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-cly1">law_outlawed_dissent = disapprove<br>law_censorship = approve<br>law_right_of_assembly = approve<br>law_protected_speech = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = neutral<br>law_state_controlled_labor_unions = approve<br>law_limited_labor_unions = strongly_disapprove<br>law_all_labor_unions_allowed = strongly_disapprove<br>law_socialist_labor_unions = strongly_disapprove<br>law_syndicalism = strongly_disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Traditional Power</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-0lax">law_autocracy = strongly_approve<br>law_technocracy = strongly_disapprove<br>law_oligarchy = approve<br>law_landed_voting = neutral<br>law_wealth_voting = strongly_disapprove<br>law_census_voting = strongly_disapprove<br>law_universal_suffrage = strongly_disapprove<br>law_anarchy = strongly_disapprove<br>law_military_junta = strongly_disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-cly1">law_hereditary_bureaucrats = approve<br>law_appointed_bureaucrats = disapprove<br>law_elected_bureaucrats = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = neutral<br>law_state_controlled_labor_unions = disapprove<br>law_limited_labor_unions = strongly_disapprove<br>law_all_labor_unions_allowed = strongly_disapprove<br>law_socialist_labor_unions = strongly_disapprove<br>law_syndicalism = strongly_disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">State Power</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-0lax">law_hereditary_bureaucrats = neutral<br>law_appointed_bureaucrats = strongly_approve<br>law_elected_bureaucrats = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="3">Meritocratic Autocrat</td>
+    <td class="tg-0lax" rowspan="3">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-0lax">law_autocracy = strongly_approve<br>law_technocracy = strongly_disapprove<br>law_oligarchy = neutral<br>law_landed_voting = neutral<br>law_wealth_voting = disapprove<br>law_census_voting = strongly_disapprove<br>law_universal_suffrage = strongly_disapprove<br>law_anarchy = strongly_disapprove<br>law_military_junta = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-0lax">law_hereditary_bureaucrats = disapprove<br>law_appointed_bureaucrats = strongly_approve<br>law_elected_bureaucrats = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = neutral<br>law_state_controlled_labor_unions = disapprove<br>law_limited_labor_unions = strongly_disapprove<br>law_all_labor_unions_allowed = strongly_disapprove<br>law_socialist_labor_unions = strongly_disapprove<br>law_syndicalism = strongly_disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Dissenter*</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Internal Security</td>
+    <td class="tg-0lax">law_no_home_affairs = strongly_approve<br>law_national_guard = neutral<br>law_secret_police = strongly_disapprove<br>law_guaranteed_liberties = strongly_approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-0lax">law_outlawed_dissent = strongly_disapprove<br>law_censorship = disapprove<br>law_right_of_assembly = approve<br>law_protected_speech = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Unionist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-0lax">law_outlawed_dissent = strongly_disapprove<br>law_censorship = disapprove<br>law_right_of_assembly = neutral<br>law_protected_speech = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = strongly_disapprove<br>law_state_controlled_labor_unions = disapprove<br>law_limited_labor_unions = disapprove<br>law_all_labor_unions_allowed = approve<br>law_socialist_labor_unions = disapprove<br>law_syndicalism = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">State Unionist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-cly1">law_hereditary_bureaucrats = neutral<br>law_appointed_bureaucrats = approve<br>law_elected_bureaucrats = neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = neutral<br>law_state_controlled_labor_unions = approve<br>law_limited_labor_unions = disapprove<br>law_all_labor_unions_allowed = strongly_disapprove<br>law_socialist_labor_unions = disapprove<br>law_syndicalism = strongly_disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="2">Institutional Syndicalist</td>
+    <td class="tg-0lax" rowspan="2">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-cly1">law_autocracy = strongly_disapprove<br>law_technocracy = disapprove<br>law_oligarchy = strongly_disapprove<br>law_landed_voting = strongly_disapprove<br>law_wealth_voting = disapprove<br>law_census_voting = neutral<br>law_universal_suffrage = strongly_approve<br>law_anarchy = neutral<br>law_military_junta = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = strongly_disapprove<br>law_state_controlled_labor_unions = disapprove<br>law_limited_labor_unions = disapprove<br>law_all_labor_unions_allowed = neutral<br>law_socialist_labor_unions = disapprove<br>law_syndicalism = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Syndicalist</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-cly1">law_autocracy = strongly_disapprove<br>law_technocracy = disapprove<br>law_oligarchy = strongly_disapprove<br>law_landed_voting = strongly_disapprove<br>law_wealth_voting = disapprove<br>law_census_voting = neutral<br>law_universal_suffrage = strongly_approve<br>law_anarchy = neutral<br>law_military_junta = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-0lax">law_hereditary_bureaucrats = strongly_disapprove<br>law_appointed_bureaucrats = neutral<br>law_elected_bureaucrats = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-0lax">law_outlawed_dissent = strongly_disapprove<br>law_censorship = strongly_disapprove<br>law_right_of_assembly = neutral<br>law_protected_speech = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = strongly_disapprove<br>law_state_controlled_labor_unions = disapprove<br>law_limited_labor_unions = disapprove<br>law_all_labor_unions_allowed = neutral<br>law_socialist_labor_unions = disapprove<br>law_syndicalism = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Anarcho-Syndicalist</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Distribution of Power</td>
+    <td class="tg-cly1">law_autocracy = strongly_disapprove<br>law_oligarchy = strongly_disapprove<br>law_technocracy = strongly_disapprove<br>law_military_junta = strongly_disapprove<br>law_landed_voting = strongly_disapprove<br>law_wealth_voting = strongly_disapprove<br>law_census_voting = strongly_disapprove<br>law_universal_suffrage = neutral<br>law_anarchy = strongly_approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Bureaucracy</td>
+    <td class="tg-0lax">law_hereditary_bureaucrats = strongly_disapprove<br>law_appointed_bureaucrats = disapprove<br>law_elected_bureaucrats = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Free Speech</td>
+    <td class="tg-0lax">law_outlawed_dissent = strongly_disapprove<br>law_censorship = strongly_disapprove<br>law_right_of_assembly = disapprove<br>law_protected_speech = strongly_approve</td>
+  </tr>
+  <tr>
+    <td class="tg-cly1">Labor Unions</td>
+    <td class="tg-0lax">law_illegal_labor_unions = strongly_disapprove<br>law_state_controlled_labor_unions = strongly_disapprove<br>law_limited_labor_unions = strongly_disapprove<br>law_syndicalism = strongly_approve<br>law_all_labor_unions_allowed = neutral<br>law_socialist_labor_unions = disapprove</td>
+  </tr>
+</tbody>
+</table>
