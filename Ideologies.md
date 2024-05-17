@@ -33,27 +33,63 @@ Additionally, each Ideology falls into one of 10 categories, defined by what Law
 
 If more specifics are desired, here is the complete list of Ideologies present in the Better Politics Mode, as of 2.1.
 ### Governance
-| Name                | Image          | Laws                    | Approvals |
-|  ---                |     ---        |          ---            | ---       |
-| Liberal Republican  | WIP            | Governance Principles:  | <ul><li>Monarchy = disapprove</li><li>Theocracy = disapprove</li><li>Presidential Republic = approve</li><li>Parliamentary Republic = approve</li><li>Council Republic = strongly disapprove</li></ul>|
-| Radical Republican  | WIP            | Governance Principles:  | <ul><li>Monarchy = strongly disapprove</li><li>Theocracy = strongly disapprove</li><li>Presidential Republic = strongly approve</li><li>Parliamentary Republic = strongly approve</li><li>Council Republic = disapprove</li></ul>|
-| Moderate Proletarian| WIP            | Governance Principles:  | <ul><li>Monarchy = strongly disapprove</li><li>Theocracy = strongly disapprove</li><li>Presidential Republic = approve</li><li>Parliamentary Republic = approve</li><li>Council Republic = approve</li></ul>|
-| Radical Proletarian | WIP            | Governance Principles:  | <ul><li>Monarchy = strongly disapprove</li><li>Theocracy = strongly disapprove</li><li>Presidential Republic = disapprove</li><li>Parliamentary Republic = disapprove</li><li>Council Republic = strongly approve</li></ul>|
-| Moderate Monarchist | WIP            | Governance Principles:  | <ul><li>Monarchy = approve</li><li>Theocracy = neutral</li><li>Presidential Republic = disapprove</li><li>Parliamentary Republic = disapprove</li><li>Council Republic = strongly disapprove</li></ul>|
-| Radical Monarchist  | WIP            | Governance Principles:  | <ul><li>Monarchy = strongly approve</li><li>Theocracy = neutral</li><li>Presidential Republic = strongly disapprove</li><li>Parliamentary Republic = strongly disapprove</li><li>Council Republic = strongly disapprove</li></ul>|
-| Theocrat            | WIP            | Governance Principles:  | <ul><li>Monarchy = neutral</li><li>Theocracy = strongly approve</li><li>Presidential Republic = strongly disapprove</li><li>Parliamentary Republic = strongly disapprove</li><li>Council Republic = strongly disapprove</li></ul>|
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-npuh"><span style="font-weight:var(--base-text-weight-semibold, 600)">Name</span></th>
+    <th class="tg-npuh"><span style="font-weight:var(--base-text-weight-semibold, 600)">Image</span></th>
+    <th class="tg-npuh"><span style="font-weight:var(--base-text-weight-semibold, 600)">Laws</span></th>
+    <th class="tg-npuh"><span style="font-weight:var(--base-text-weight-semibold, 600)">Approvals</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-76ga">Liberal Republican</td>
+    <td class="tg-76ga">WIP</td>
+    <td class="tg-76ga">Governance Principles:</td>
+    <td class="tg-hx86">Monarchy = disapprove<br>Theocracy = disapprove<br>Presidential Republic = approve<br>Parliamentary Republic = approve<br>Council Republic = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-76ga">Radical Republican</td>
+    <td class="tg-76ga">WIP</td>
+    <td class="tg-76ga">Governance Principles:</td>
+    <td class="tg-hx86">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = strongly approve<br>Parliamentary Republic = strongly approve<br>Council Republic = disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-76ga">Moderate Proletarian</td>
+    <td class="tg-76ga">WIP</td>
+    <td class="tg-76ga">Governance Principles:</td>
+    <td class="tg-hx86">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = approve<br>Parliamentary Republic = approve<br>Council Republic = approve</td>
+  </tr>
+  <tr>
+    <td class="tg-76ga">Radical Proletarian</td>
+    <td class="tg-76ga">WIP</td>
+    <td class="tg-76ga">Governance Principles:</td>
+    <td class="tg-hx86">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = disapprove<br>Parliamentary Republic = disapprove<br>Council Republic = strongly approve</td>
+  </tr>
+  <tr>
+    <td class="tg-76ga">Moderate Monarchist</td>
+    <td class="tg-76ga">WIP</td>
+    <td class="tg-76ga">Governance Principles:</td>
+    <td class="tg-hx86">Monarchy = approve<br>Theocracy = neutral<br>Presidential Republic = disapprove<br>Parliamentary Republic = disapprove<br>Council Republic = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-76ga">Radical Monarchist</td>
+    <td class="tg-76ga">WIP</td>
+    <td class="tg-76ga">Governance Principles:</td>
+    <td class="tg-hx86">Monarchy = strongly approve<br>Theocracy = neutral<br>Presidential Republic = strongly disapprove<br>Parliamentary Republic = strongly disapprove<br>Council Republic = strongly disapprove</td>
+  </tr>
+  <tr>
+    <td class="tg-76ga">Theocrat</td>
+    <td class="tg-76ga">WIP</td>
+    <td class="tg-76ga">Governance Principles:</td>
+    <td class="tg-hx86">Monarchy = neutral<br>Theocracy = strongly approve<br>Presidential Republic = strongly disapprove<br>Parliamentary Republic = strongly disapprove<br>Council Republic = strongly disapprove</td>
+  </tr>
+</tbody>
+</table>
 
 ### Distribution of Power
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-cly1{text-align:left;vertical-align:middle}
-.tg .tg-8bk3{background-color:#FFF;color:#1F2328;font-weight:bold;text-align:center;vertical-align:bottom}
-.tg .tg-0lax{text-align:left;vertical-align:top}
-</style>
+
 <table class="tg">
 <thead>
   <tr>
@@ -338,3 +374,6 @@ If more specifics are desired, here is the complete list of Ideologies present i
   </tr>
 </tbody>
 </table>
+
+### State
+WIP
