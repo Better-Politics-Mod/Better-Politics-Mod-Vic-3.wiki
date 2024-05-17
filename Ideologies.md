@@ -15,9 +15,9 @@ Each ideology in the Better Politics Mod is color coded, in order to give the pl
 * Brown is associated with Fascism and modern Authoritarianism in general.
 * Grey is associated with Traditionalism and Institutional Interest Groups in general.
 
-## Catagories
+## Categories
 
-Additionally, each Ideology falls into one of 10 catagories, defined by what Laws it relates to. Institutional Interest Groups tend to only have a few, while Ideological Interest Groups usually have all of them. Here is the list of said 10, in the order that they appear on the Politics Screen of one's country;
+Additionally, each Ideology falls into one of 10 categories, defined by what Laws it relates to. Institutional Interest Groups tend to only have a few, while Ideological Interest Groups usually have all of them. Here is the list of said 10, in the order that they appear on the Politics Screen of one's country;
 * Governance Ideologies relate to the Governance Principle law.
 * Distribution of Power Ideologies relate to the Distribution of Power, Bureaucracy, Free Speech, and Labor Unions laws.
 * State Ideologies relate to the Centralization, Internal Security, and Policing laws.
