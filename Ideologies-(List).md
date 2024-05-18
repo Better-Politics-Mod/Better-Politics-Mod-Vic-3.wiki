@@ -14,7 +14,7 @@ This is the complete list of ideologies present in the Better Politics Mod, as o
 <tbody>
   <tr>
     <td class="tg-cly1">Liberal Republican</td>
-    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">![](https://github.com/Limabot/BPM-Ideology-Images/blob/88e162120d06603f9eaaed73e4fd129db2b047a6/liberal_republican.png)</td>
     <td class="tg-0lax" rowspan="7">Governance Principles</td>
     <td class="tg-cly1">Monarchy = disapprove<br>Theocracy = disapprove<br>Presidential Republic = approve<br>Parliamentary Republic = approve<br>Council Republic = strongly disapprove</td>
     <td class="tg-cly1">This group believes that a republican form of government is best suited for their country.</td>
