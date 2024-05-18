@@ -12,7 +12,7 @@ Each ideology in the Better Politics Mod is color coded, in order to give the pl
 * Pink is associated with Social Democracy and Progressivism.
 * Black is associated with Anarchism.
 * White is associated with Religion and Theocracy.
-* Brown is associated with Fascism and modern Authoritarianism in general.
+* Brown is associated with Fascism, Militarism and modern Authoritarianism in general.
 * Grey is associated with Traditionalism and Institutional Interest Groups in general.
 
 ## Categories
