@@ -4,48 +4,56 @@ This is the complete list of ideologies present in the Better Politics Mod, as o
 <table class="tg">
 <thead>
   <tr>
-    <th class="tg-npuh"><span style="font-weight:var(--base-text-weight-semibold, 600)">Name</span></th>
-    <th class="tg-npuh"><span style="font-weight:var(--base-text-weight-semibold, 600)">Image</span></th>
-    <th class="tg-npuh"><span style="font-weight:var(--base-text-weight-semibold, 600)">Laws</span></th>
-    <th class="tg-npuh"><span style="font-weight:var(--base-text-weight-semibold, 600)">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Description</span></th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td class="tg-76ga">Liberal Republican</td>
-    <td class="tg-76ga">WIP</td>
-    <td class="tg-76ga" rowspan="7">Governance Principles</td>
-    <td class="tg-hx86">Monarchy = disapprove<br>Theocracy = disapprove<br>Presidential Republic = approve<br>Parliamentary Republic = approve<br>Council Republic = strongly disapprove</td>
+    <td class="tg-cly1">Liberal Republican</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-0lax" rowspan="7">Governance Principals</td>
+    <td class="tg-cly1">Monarchy = disapprove<br>Theocracy = disapprove<br>Presidential Republic = approve<br>Parliamentary Republic = approve<br>Council Republic = strongly disapprove</td>
+    <td class="tg-cly1">This group believes that a republican form of government is best suited for their country.</td>
   </tr>
   <tr>
-    <td class="tg-76ga">Radical Republican</td>
-    <td class="tg-76ga">WIP</td>
-    <td class="tg-hx86">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = strongly approve<br>Parliamentary Republic = strongly approve<br>Council Republic = disapprove</td>
+    <td class="tg-cly1">Radical Republican</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = strongly approve<br>Parliamentary Republic = strongly approve<br>Council Republic = disapprove</td>
+    <td class="tg-cly1">Moreso than liberal republicans, this group sees all other forms of government as inherently oppressive.</td>
   </tr>
   <tr>
-    <td class="tg-76ga">Moderate Proletarian</td>
-    <td class="tg-76ga">WIP</td>
-    <td class="tg-hx86">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = approve<br>Parliamentary Republic = approve<br>Council Republic = approve</td>
+    <td class="tg-cly1">Moderate Proletarian</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = approve<br>Parliamentary Republic = approve<br>Council Republic = approve</td>
+    <td class="tg-cly1">A subgroup of radical republicans, this group will also push for a republic composed of worker's councils.</td>
   </tr>
   <tr>
-    <td class="tg-76ga">Radical Proletarian</td>
-    <td class="tg-76ga">WIP</td>
-    <td class="tg-hx86">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = disapprove<br>Parliamentary Republic = disapprove<br>Council Republic = strongly approve</td>
+    <td class="tg-cly1">Radical Proletarian</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">Monarchy = strongly disapprove<br>Theocracy = strongly disapprove<br>Presidential Republic = disapprove<br>Parliamentary Republic = disapprove<br>Council Republic = strongly approve</td>
+    <td class="tg-cly1">This group will push for the dictatorship of the proletariat as the only acceptable form of government on the way to stateless communism.</td>
   </tr>
   <tr>
-    <td class="tg-76ga">Moderate Monarchist</td>
-    <td class="tg-76ga">WIP</td>
-    <td class="tg-hx86">Monarchy = approve<br>Theocracy = neutral<br>Presidential Republic = disapprove<br>Parliamentary Republic = disapprove<br>Council Republic = strongly disapprove</td>
+    <td class="tg-cly1">Moderate Monarchist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">Monarchy = approve<br>Theocracy = neutral<br>Presidential Republic = disapprove<br>Parliamentary Republic = disapprove<br>Council Republic = strongly disapprove</td>
+    <td class="tg-cly1">This group believes that a monarchy is bested suited for their country.</td>
   </tr>
   <tr>
-    <td class="tg-76ga">Radical Monarchist</td>
-    <td class="tg-76ga">WIP</td>
-    <td class="tg-hx86">Monarchy = strongly approve<br>Theocracy = neutral<br>Presidential Republic = strongly disapprove<br>Parliamentary Republic = strongly disapprove<br>Council Republic = strongly disapprove</td>
+    <td class="tg-cly1">Radical Monarchist</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">Monarchy = strongly approve<br>Theocracy = neutral<br>Presidential Republic = strongly disapprove<br>Parliamentary Republic = strongly disapprove<br>Council Republic = strongly disapprove</td>
+    <td class="tg-cly1">Moreso than moderate monarchists, this group sees republicanism as inherently threatening to the social order.</td>
   </tr>
   <tr>
-    <td class="tg-76ga">Theocrat</td>
-    <td class="tg-76ga">WIP</td>
-    <td class="tg-hx86">Monarchy = neutral<br>Theocracy = strongly approve<br>Presidential Republic = strongly disapprove<br>Parliamentary Republic = strongly disapprove<br>Council Republic = strongly disapprove</td>
+    <td class="tg-cly1">Theocrat</td>
+    <td class="tg-cly1">WIP</td>
+    <td class="tg-cly1">Monarchy = neutral<br>Theocracy = strongly approve<br>Presidential Republic = strongly disapprove<br>Parliamentary Republic = strongly disapprove<br>Council Republic = strongly disapprove</td>
+    <td class="tg-cly1">This group believes that the government should be inseparable from religious authority.</td>
   </tr>
 </tbody>
 </table>
@@ -357,6 +365,7 @@ This is the complete list of ideologies present in the Better Politics Mod, as o
 </table>
 
 ### State
+
 <table class="tg">
 <thead>
   <tr>
@@ -364,139 +373,150 @@ This is the complete list of ideologies present in the Better Politics Mod, as o
     <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
     <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
     <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Description</span></th>
   </tr>
 </thead>
 <tbody>
   <tr>
     <td class="tg-0lax" rowspan="3">Minimal State</td>
     <td class="tg-0lax" rowspan="3">WIP</td>
-    <td class="tg-7zrl">Centralization</td>
-    <td class="tg-0lax">unitary = strongly disapprove<br>devolved = disapprove<br>federated = neutral<br>confederated = neutral<br>ad hoc centralization = strongly disapprove</td>
+    <td class="tg-cly1">Centralization</td>
+    <td class="tg-cly1">unitary = strongly disapprove<br>devolved = disapprove<br>federated = neutral<br>confederated = neutral<br>ad hoc centralization = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="3">This group believes that the state should be as small as possible, if it exists at all.</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Internal Security</td>
-    <td class="tg-0lax">no home affairs = strongly approve<br>national guard = strongly disapprove<br>secret police = strongly disapprove<br>guaranteed liberties = approve</td>
+    <td class="tg-cly1">Internal Security</td>
+    <td class="tg-cly1">no home affairs = strongly approve<br>national guard = strongly disapprove<br>secret police = strongly disapprove<br>guaranteed liberties = approve</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Policing</td>
-    <td class="tg-0lax">no police = strongly approve<br>local police = disapprove<br>dedicated police = strongly disapprove<br>militarized police = strongly disapprove<br>elected police = strongly approve</td>
+    <td class="tg-cly1">Policing</td>
+    <td class="tg-cly1">no police = strongly approve<br>local police = disapprove<br>dedicated police = strongly disapprove<br>militarized police = strongly disapprove<br>elected police = strongly approve</td>
   </tr>
   <tr>
     <td class="tg-0lax" rowspan="3">Decentralized State</td>
     <td class="tg-0lax" rowspan="3">WIP</td>
-    <td class="tg-7zrl">Centralization</td>
-    <td class="tg-0lax">unitary = disapprove<br>devolved = neutral<br>federated = approve<br>confederated = strongly approve<br>ad hoc centralization = strongly approve</td>
+    <td class="tg-cly1">Centralization</td>
+    <td class="tg-cly1">unitary = disapprove<br>devolved = neutral<br>federated = approve<br>confederated = strongly approve<br>ad hoc centralization = strongly approve</td>
+    <td class="tg-0lax" rowspan="3">This group believes that state power should be devolved to local authorities, which may range from democratic councils to local nobility, depending on the form of government.</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Internal Security</td>
-    <td class="tg-0lax">no home affairs = approve<br>national guard = approve<br>secret police = strongly disapprove<br>guaranteed liberties = neutral</td>
+    <td class="tg-cly1">Internal Security</td>
+    <td class="tg-cly1">no home affairs = approve<br>national guard = approve<br>secret police = strongly disapprove<br>guaranteed liberties = neutral</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Policing</td>
-    <td class="tg-0lax">no police = neutral<br>local police = strongly approve<br>dedicated police = disapprove<br>militarized police = strongly disapprove<br>elected police = disapprove</td>
+    <td class="tg-cly1">Policing</td>
+    <td class="tg-cly1">no police = neutral<br>local police = strongly approve<br>dedicated police = disapprove<br>militarized police = strongly disapprove<br>elected police = disapprove</td>
   </tr>
   <tr>
     <td class="tg-0lax" rowspan="3">Limited State</td>
     <td class="tg-0lax" rowspan="3">WIP</td>
-    <td class="tg-7zrl">Centralization</td>
-    <td class="tg-0lax">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = neutral<br>ad hoc centralization = disapprove</td>
+    <td class="tg-cly1">Centralization</td>
+    <td class="tg-cly1">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = neutral<br>ad hoc centralization = disapprove</td>
+    <td class="tg-0lax" rowspan="3">This group believes in a limited, liberal state tasked with ensuring the proper function of civil society, and nothing more.</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Internal Security</td>
-    <td class="tg-0lax">no home affairs = neutral<br>national guard = neutral<br>secret police = strongly disapprove<br>guaranteed liberties = neutral</td>
+    <td class="tg-cly1">Internal Security</td>
+    <td class="tg-cly1">no home affairs = neutral<br>national guard = neutral<br>secret police = strongly disapprove<br>guaranteed liberties = neutral</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Policing</td>
-    <td class="tg-0lax">no police = disapprove<br>local police = approve<br>dedicated police = neutral<br>militarized police = disapprove<br>elected police = strongly disapprove</td>
+    <td class="tg-cly1">Policing</td>
+    <td class="tg-cly1">no police = disapprove<br>local police = approve<br>dedicated police = neutral<br>militarized police = disapprove<br>elected police = strongly disapprove</td>
   </tr>
   <tr>
     <td class="tg-0lax" rowspan="3">Powerful State</td>
     <td class="tg-0lax" rowspan="3">WIP</td>
-    <td class="tg-7zrl">Centralization</td>
-    <td class="tg-0lax">unitary = approve<br>devolved = approve<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = disapprove</td>
+    <td class="tg-cly1">Centralization</td>
+    <td class="tg-cly1">unitary = approve<br>devolved = approve<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = disapprove</td>
+    <td class="tg-0lax" rowspan="3">This group believes in a strong, centralized state capable of enforcing its will on the masses.</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Internal Security</td>
-    <td class="tg-0lax">no home affairs = strongly disapprove<br>national guard = approve<br>secret police = neutral<br>guaranteed liberties = disapprove</td>
+    <td class="tg-cly1">Internal Security</td>
+    <td class="tg-cly1">no home affairs = strongly disapprove<br>national guard = approve<br>secret police = neutral<br>guaranteed liberties = disapprove</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Policing</td>
-    <td class="tg-0lax">no police = disapprove<br>local police = neutral<br>dedicated police = approve<br>militarized police = approve<br>elected police = strongly disapprove</td>
+    <td class="tg-cly1">Policing</td>
+    <td class="tg-cly1">no police = disapprove<br>local police = neutral<br>dedicated police = approve<br>militarized police = approve<br>elected police = strongly disapprove</td>
   </tr>
   <tr>
     <td class="tg-0lax" rowspan="3">Progressive State</td>
     <td class="tg-0lax" rowspan="3">WIP</td>
-    <td class="tg-7zrl">Centralization</td>
-    <td class="tg-0lax">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = strongly disapprove</td>
+    <td class="tg-cly1">Centralization</td>
+    <td class="tg-cly1">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="3">This group believes in a strong, progressive state that uses its power to guarantee the rights and welfare of its citizens.</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Internal Security</td>
-    <td class="tg-0lax">no home affairs = disapprove<br>national guard = disapprove<br>secret police = disapprove<br>guaranteed liberties = strongly approve</td>
+    <td class="tg-cly1">Internal Security</td>
+    <td class="tg-cly1">no home affairs = disapprove<br>national guard = disapprove<br>secret police = disapprove<br>guaranteed liberties = strongly approve</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Policing</td>
-    <td class="tg-0lax">no police = strongly disapprove<br>local police = approve<br>dedicated police = neutral<br>militarized police = strongly disapprove<br>elected police = neutral</td>
+    <td class="tg-cly1">Policing</td>
+    <td class="tg-cly1">no police = strongly disapprove<br>local police = approve<br>dedicated police = neutral<br>militarized police = strongly disapprove<br>elected police = neutral</td>
   </tr>
   <tr>
     <td class="tg-0lax" rowspan="3">Security State</td>
     <td class="tg-0lax" rowspan="3">WIP</td>
-    <td class="tg-7zrl">Centralization</td>
-    <td class="tg-0lax">unitary = approve<br>devolved = neutral<br>federated = disapprove<br>confederated = strongly disapprove<br>ad hoc centralization = strongly disapprove</td>
+    <td class="tg-cly1">Centralization</td>
+    <td class="tg-cly1">unitary = approve<br>devolved = neutral<br>federated = disapprove<br>confederated = strongly disapprove<br>ad hoc centralization = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="3">This group believes in a very powerful state that places its own security above all other concerns in society.</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Internal Security</td>
-    <td class="tg-0lax">no home affairs = strongly disapprove<br>national guard = neutral<br>secret police = strongly approve<br>guaranteed liberties = strongly disapprove</td>
+    <td class="tg-cly1">Internal Security</td>
+    <td class="tg-cly1">no home affairs = strongly disapprove<br>national guard = neutral<br>secret police = strongly approve<br>guaranteed liberties = strongly disapprove</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Policing</td>
-    <td class="tg-0lax">no police = strongly disapprove<br>local police = strongly disapprove<br>dedicated police = neutral<br>militarized police = strongly approve<br>elected police = strongly disapprove</td>
+    <td class="tg-cly1">Policing</td>
+    <td class="tg-cly1">no police = strongly disapprove<br>local police = strongly disapprove<br>dedicated police = neutral<br>militarized police = strongly approve<br>elected police = strongly disapprove</td>
   </tr>
   <tr>
     <td class="tg-0lax" rowspan="3">Subjugated State</td>
     <td class="tg-0lax" rowspan="3">WIP</td>
-    <td class="tg-7zrl">Centralization</td>
-    <td class="tg-0lax">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = strongly disapprove</td>
+    <td class="tg-cly1">Centralization</td>
+    <td class="tg-cly1">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="3">This group wants to subjugate the state to the ends of its eventually withering away.</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Internal Security</td>
-    <td class="tg-0lax">no home affairs = approve<br>national guard = disapprove<br>secret police = strongly disapprove<br>guaranteed liberties = approve</td>
+    <td class="tg-cly1">Internal Security</td>
+    <td class="tg-cly1">no home affairs = approve<br>national guard = disapprove<br>secret police = strongly disapprove<br>guaranteed liberties = approve</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Policing</td>
-    <td class="tg-0lax">no police = approve<br>local police = neutral<br>dedicated police = disapprove<br>militarized police = strongly disapprove<br>elected police = strongly approve</td>
+    <td class="tg-cly1">Policing</td>
+    <td class="tg-cly1">no police = approve<br>local police = neutral<br>dedicated police = disapprove<br>militarized police = strongly disapprove<br>elected police = strongly approve</td>
   </tr>
   <tr>
     <td class="tg-0lax" rowspan="3">Subjugated Security State</td>
     <td class="tg-0lax" rowspan="3">WIP</td>
-    <td class="tg-7zrl">Centralization</td>
-    <td class="tg-0lax">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = strongly disapprove</td>
+    <td class="tg-cly1">Centralization</td>
+    <td class="tg-cly1">unitary = neutral<br>devolved = neutral<br>federated = neutral<br>confederated = disapprove<br>ad hoc centralization = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="3">This group wants to subjugate the state to the ends of its eventually withering away, but for now feels the need to use the state to consolidate power.</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Internal Security</td>
-    <td class="tg-0lax">no home affairs = strongly disapprove<br>national guard = disapprove<br>secret police = approve<br>guaranteed liberties = neutral</td>
+    <td class="tg-cly1">Internal Security</td>
+    <td class="tg-cly1">no home affairs = strongly disapprove<br>national guard = disapprove<br>secret police = approve<br>guaranteed liberties = neutral</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Policing</td>
-    <td class="tg-0lax">no police = disapprove<br>local police = disapprove<br>dedicated police = neutral<br>militarized police = approve<br>elected police = neutral</td>
+    <td class="tg-cly1">Policing</td>
+    <td class="tg-cly1">no police = disapprove<br>local police = disapprove<br>dedicated police = neutral<br>militarized police = approve<br>elected police = neutral</td>
   </tr>
   <tr>
     <td class="tg-0lax" rowspan="3">Federated State</td>
     <td class="tg-0lax" rowspan="3">WIP</td>
-    <td class="tg-7zrl">Centralization</td>
-    <td class="tg-0lax">unitary = disapprove<br>devolved = neutral<br>federated = strongly approve<br>confederated = neutral<br>ad hoc centralization = disapprove</td>
+    <td class="tg-cly1">Centralization</td>
+    <td class="tg-cly1">unitary = disapprove<br>devolved = neutral<br>federated = strongly approve<br>confederated = neutral<br>ad hoc centralization = disapprove</td>
+    <td class="tg-0lax" rowspan="3">This group believes in a strong, federated state that shares its power with local authorities.</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Internal Security</td>
-    <td class="tg-0lax">no home affairs = neutral<br>national guard = approve<br>secret police = disapprove<br>guaranteed liberties = approve</td>
+    <td class="tg-cly1">Internal Security</td>
+    <td class="tg-cly1">no home affairs = neutral<br>national guard = approve<br>secret police = disapprove<br>guaranteed liberties = approve</td>
   </tr>
   <tr>
-    <td class="tg-7zrl">Policing</td>
-    <td class="tg-0lax">no police = disapprove<br>local police = neutral<br>dedicated police = approve<br>militarized police = neutral<br>elected police = strongly disapprove</td>
+    <td class="tg-cly1">Policing</td>
+    <td class="tg-cly1">no police = disapprove<br>local police = neutral<br>dedicated police = approve<br>militarized police = neutral<br>elected police = strongly disapprove</td>
   </tr>
 </tbody>
 </table>
 
 ### Economic
+
 <table class="tg">
 <thead>
   <tr>
