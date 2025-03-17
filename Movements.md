@@ -1,5 +1,6 @@
-Each movement that pressures an IG forms a `Faction` within that IG. 
+This information is up to date for **2.4-rc.1.2**
 
+Each movement that pressures an IG forms a `Faction` within that IG. 
 Factions interact with IGs in two key ways:
 - Splits
 - Takeovers
