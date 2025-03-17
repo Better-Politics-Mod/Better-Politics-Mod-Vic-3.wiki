@@ -19,6 +19,7 @@ Each ideology in the Better Politics Mod is color coded, in order to give the pl
 
 Additionally, each Ideology falls into one of 10 categories, defined by what Laws it relates to. Institutional Interest Groups tend to only have a few, while Ideological Interest Groups usually have all of them. Here is the list of said 10, in the order that they appear on the Politics Screen of one's country;
 * Governance Ideologies relate to the Governance Principle law.
+* Executive Ideologies relate to Executive Structure law.
 * Distribution of Power Ideologies relate to the Distribution of Power, Bureaucracy, Free Speech, and Labor Unions laws.
 * State Ideologies relate to the Centralization, Internal Security, and Policing laws.
 * Economic Ideologies relate to the Economic System, Trade Policy, Land Reform, Taxation, and Slavery laws.
