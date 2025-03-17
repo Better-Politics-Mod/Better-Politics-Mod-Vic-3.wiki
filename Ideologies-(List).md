@@ -58,8 +58,64 @@ This is the complete list of ideologies present in the Better Politics Mod, as o
 </tbody>
 </table>
 
-### Distribution of Power
+### Executive
 
+### Distribution of Power
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Name</span></th>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Image</span></th>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Laws</span></th>
+    <th class="tg-8bk3"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Approvals</span></th>
+    <th class="tg-npuh"><span style="font-weight:bold;color:#1F2328;background-color:#FFF">Description</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Independent Executive</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Executive Structure</td>
+    <td class="tg-cly1">Unified Executive = strongly approve<br>Appointed on Advice = approve<br>Ceremonial Ruler = disapprove<br>Appointed By Ruler = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="4">This group sees a need for an empowered independent executive.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Limited Executive</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Executive Structure</td>
+    <td class="tg-cly1">Unified Executive = neutral<br>Appointed on Advice = approve<br>Ceremonial Ruler = strongly approve<br>Appointed By Ruler = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="4">This group sees a need for significant limits on the ruler's powers.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Institutional Executive</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Executive Structure</td>
+    <td class="tg-cly1">Unified Executive = strongly disapprove<br>Appointed on Advice = approve<br>Ceremonial Ruler = strongly approve<br>Appointed By Ruler = strongly approve</td>
+    <td class="tg-0lax" rowspan="4">This group prefers institutional forces guide the executive.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Devolved Executive</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Executive Structure</td>
+    <td class="tg-cly1">Unified Executive = neutral<br>Appointed on Advice = approve<br>Ceremonial Ruler = approve<br>Appointed By Ruler = neutral</td>
+    <td class="tg-0lax" rowspan="4">This group prefers local institutions guide and limit the executive.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Traditional Executive</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Executive Structure</td>
+    <td class="tg-cly1">Unified Executive = strongly approve<br>Appointed on Advice = strongly disapprove<br>Ceremonial Ruler = strongly disapprove<br>Appointed By Ruler = approve</td>
+    <td class="tg-0lax" rowspan="4">This group prefers that the monarch directly exercise power.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax" rowspan="4">Ceremonial Executive</td>
+    <td class="tg-0lax" rowspan="4">WIP</td>
+    <td class="tg-cly1">Executive Structure</td>
+    <td class="tg-cly1">Unified Executive = strongly disapprove<br>Appointed on Advice = approve<br>Ceremonial Ruler = strongly approve<br>Appointed By Ruler = strongly disapprove</td>
+    <td class="tg-0lax" rowspan="4">This group prefers that the monarch be purely ceremonial.</td>
+  </tr>
+</tbody>
+</table>
 <table class="tg">
 <thead>
   <tr>
