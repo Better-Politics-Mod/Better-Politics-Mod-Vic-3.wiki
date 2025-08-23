@@ -1,4 +1,9 @@
-This information is up to date for **2.4-rc.1.2**
+This information is for **2.4**
+
+# Consciousness
+Labor and Liberal Consciousness determine how likely pops are to support movements around their interests. At low labor consciousness, only academics and a few engineers will support socialist movements, while at high labor consciousness, laborers and machinists will join in. Similarly, at low liberal consciousness only a few academics will join liberal movements.
+
+The socialist, anarchist and communist movements will only revolt at a certain labor consciousness, as it reflects a core part of their ideology and tactics.
 
 Each movement that pressures an IG forms a `Faction` within that IG. 
 Factions interact with IGs in two key ways:
