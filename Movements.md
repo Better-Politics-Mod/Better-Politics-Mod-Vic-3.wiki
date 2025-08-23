@@ -7,6 +7,7 @@ Consciousness is primarily determined by buildings, more industry increases labo
 
 The socialist, anarchist and communist movements will only revolt at a certain labor consciousness, as it reflects a core part of their ideology and tactics.
 
+# Interactions with IGs
 Each movement that pressures an IG forms a `Faction` within that IG. 
 Factions interact with IGs in two key ways:
 - Splits
